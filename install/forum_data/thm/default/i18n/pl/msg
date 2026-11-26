@@ -109,7 +109,7 @@ more_unread_messages_desc:Pokaż wiecej nieprzeczytanych wiadomości i zaznacz a
 move_thread:Przenieś
 moved:Przeniesiony do innego forum
 moved_thread_message:Ten wątek został przeniesiony do innego forum
-na:n/d
+na:nd.
 new_posts:Nowe wiadomości
 new_private_messages:Masz <span class="GenTextRed">({VAR: c})</span> {PLURAL: c|nieodczytaną prywatną wiadomość|nieodczytane prywatne wiadomości|nieodczytanych prywatnych wiadomości}
 new_thread:Utwórz nowy wątek

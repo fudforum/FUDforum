@@ -479,6 +479,8 @@ login_login_btn:Submeter
 login_name_required:Login requer nome
 login_passwd_required:Senha requerida
 login_invalid_radius:Combinação inválida de Usuário/Senha
+login_or:ou...
+login_alternatives:Iniciar sessão com:
 reset_confirmation:Obrigado por se ter registado,\n\nPara ativar a sua conta, acesse o endereço (URL) abaixo:\n\n{VAR: url}\n\nA partir do momento que sua conta estiver ativa, você estará acessando o fórum e\nserá redirecionado para a página pricipal do fórum.
 reset_reset:Olá,\n\nVocê pediu para que a sua senha fosse restaurada. Para restaurar a sua senha\npor favor acesse o endereço (URL) abaixo:\n\n{VAR: url}\n\nNOTE: Este fórum guarda as senhas com um sistema de criptografia não reversível o que quer dizer que, uma vez informada a senha, esta será codificada e não haverá possibilidade de a recuperar.\nEste médodo funciona através da codificação da senha informada e comparação entre ela e a senha codificada armazenada em nosso servidor.
 rpasswd_invalid_passwd:Senha Inválida
@@ -1131,8 +1133,7 @@ move_msg_th_expl:Especifique a ID do tópico de destino (pode estar em outros f�
 captcha_img_alt:Verificação por Captcha: você precisará reconhecer o texto nesta imagem.
 captcha_img_help:Não há zero ou um na imagem.
 powered-by:Powered by: FUDforum {GVAR: FORUM_VERSION}.
-# Fuzzy
-copyright:Direitos autorais &copy;2001-2023 <a href="http://fudforum.org/">FUDforum Bulletin Board Software</a>
+copyright:Direitos autorais &copy;2001-2026 <a href="http://fudforum.org/">FUDforum Bulletin Board Software</a>
 code_title:Código:
 code_select_all:Selecionar tudo
 code_show_hide:Mostrar/esconder
