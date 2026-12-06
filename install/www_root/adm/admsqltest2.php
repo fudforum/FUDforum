@@ -36,7 +36,10 @@ if (php_sapi_name() == 'cli') {
 	$_POST['DBHOST_PASSWORD']   = $_SERVER['argv'][6];
 }
 
-if (empty($_POST['DATA_DIR']) || !is_dir($_POST['DATA_DIR'])) {
+if (empty($_POST['DATA_DIR']) || strpos($_POST['DATA_DIR'], '://') !== false || !is_dir($_POST['DATA_DIR'])) {
+	die('Go away!');
+}
+if (empty($_POST['CF_DBHOST_DBTYPE']) || !preg_match('/^[a-z0-9_]+$/', $_POST['CF_DBHOST_DBTYPE'])) {
 	die('Go away!');
 }
 
@@ -52,7 +55,7 @@ $GLOBALS['DBHOST_TBL_PREFIX'] = $_POST['CF_DBHOST_TBL_PREFIX'];
 // Load common ACP functions.
 include $GLOBALS['DATA_DIR'] .'include/adm_common.inc';
 
-pf('<h1>Test '. $DBHOST_DBTYPE .' driver</h1>', true);
+pf('<h1>Test '. htmlspecialchars($DBHOST_DBTYPE) .' driver</h1>', true);
 $tab = $DBHOST_TBL_PREFIX .'test_table';
 
 /* Load FUDforum's DB driver. It will attempt to connect by itself. */
