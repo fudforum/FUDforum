@@ -1,5 +1,5 @@
 /**
-* copyright            : (C) 2001-2023 Advanced Internet Designs Inc.
+* copyright            : (C) 2001-2026 Advanced Internet Designs Inc.
 * email                : forum@prohost.org
 * $Id$
 *
@@ -12,25 +12,33 @@
 
 {PAGE: FORUM_CSS forum's css styles}
 
+html {
+	font-size: 16px;
+}
+
 /* Hide some info on small screens that are 992px or less. */
 @media screen and (max-width: 992px) {
-  .hide1 {
-    display:none;
-  }
+ 	.hide1 {
+		display:none;
+	}
 }
 /* Hide even more on smaller screens that are 768px or less. */
 @media screen and (max-width: 768px) {
-  .hide1, .hide2 {
-    display:none;
-  }
+	.hide1, .hide2 {
+		display:none;
+	}
+	html {
+		font-size: 16px;
+	}
 }
 
 body {
 	background: #e5e5e5;
 	color: #000;
-	margin: 0px;
+	margin: 0;
 	font-family: Verdana,Geneva,Lucida,'Lucida Grande',Arial,Helvetica,Sans-serif;
-	font-size: 100%;
+	font-size: 1rem;
+	line-height: 1.6;
 }
 
 .header, .content, .footer {
@@ -40,9 +48,6 @@ body {
 	border: 1px solid #aebdc4;
 	padding: 5px;
 	margin: 5px;
-
-	-moz-border-radius: 0.75em;
-	-webkit-border-radius: 0.75em;
 	border-radius: 0.75em;
 
 /* Uncomment for fixed width layout:
@@ -62,8 +67,7 @@ text,	a:link, a:visited, a:active, a.CatLink, .CatDesc, .CatLockedName, .GenText
 	a.big:link, a.big:active, a.big:visited, .small, a.small:link, a.small:active, a.small:visited, .curtime,
 	font.anon, font.reg, td.permYES, td.permNO, td.repI, font.selmsgInd, fieldset
 {
-	font-family: Verdana,Geneva,Lucida,'Lucida Grande',Arial,Helvetica,Sans-serif;
-	font-size: 10pt;
+	font-size: 1rem;
 	line-height: 1.6;
 }
 
@@ -73,7 +77,7 @@ a:link, a:visited, a:active, a.PagerLink {
 }
 
 a.CatLink {
-	font-size: 10pt;
+	font-size: 1rem;
 	font-weight: bold;
 	text-decoration: none;
 	color: #000;
@@ -86,7 +90,7 @@ a.CatLink {
 }
 
 .CatLockedName {
-	font-size: 10pt;
+	font-size: 1rem;
 	font-weight: bold;
 }
 
@@ -107,13 +111,13 @@ text, .GenText, .MsgIg, td.repI {
 	font-weight: bold;
 }
 
-.SmallText, .DateText, .TopBy, td.permYES, td.permNO, .SmallText a {
+.SmallText, .TopBy, td.permYES, td.permNO, .SmallText a {
 	color: #202020;
-	font-size: x-small;
+	font-size: 0.8rem;
 }
 
 th {
-	font-size: 10pt;
+	font-size: 1rem;
 	text-align: left;
 	color: #fff;
 	font-weight: bold;
@@ -123,7 +127,7 @@ th {
 }
 
 a.thLnk:link, a.thLnk:active, a.thLnk:visited {
-	font-size: 10pt;
+	font-size: 1rem;
 	text-decoration: underline;
 	color: #eee;
 }
@@ -150,13 +154,11 @@ a.thLnk:visited {
 
 .MsgToolBar {
 	background: #dee2e6;
-	padding-left: 3px;
-	padding-right: 3px;
+	padding: 0 3px;
 }
 
 .MsgSpacer {
-	padding-bottom: 2px;
-	padding-top: 2px;
+	padding: 2px 0;
 }
 
 .PollTable, .ContentTable, .MsgTable, .DialogTable, .PreviewTable, .AnnonTable {
@@ -168,7 +170,7 @@ a.thLnk:visited {
 }
 
 font.ptp { /* space between poll title & number of votes */
-	font-size: smaller;
+	font-size: 0.8rem;
 	padding-left: 10px;
 }
 
@@ -177,8 +179,7 @@ font.ptp { /* space between poll title & number of votes */
 }
 
 .MsgTable {
-	margin-top: 0;
-	margin-bottom: 0;
+	margin: 0;
 	border: 1px solid #888;
 }
 
@@ -193,14 +194,10 @@ font.ptp { /* space between poll title & number of votes */
 .AnnText {
 	color: #000;
 	background: #f5d300;
-	margin-top: 7px;
-	margin-bottom: 7px;
+	margin: 7px 0;
 }
 
-.AnnSubjText {
-	font-weight: bold;
-}
-
+.AnnSubjText,
 .MsgSubText {
 	font-weight: bold;
 }
@@ -211,7 +208,7 @@ a.MsgSubText, a.MsgSubText:visited {
 }
 
 .MsgBodyText {
-	font-size: 10pt;
+	font-size: 1rem;
 	display: block;
 	line-height: 1.7;
 }
@@ -223,15 +220,12 @@ a.MsgSubText, a.MsgSubText:visited {
 }
 
 .FormattingToolsCLR {
-	-moz-border-radius: 0.15em;
-	-webkit-border-radius: 0.15em;
 	border-radius: 0.15em;
-
 	padding: 1px;
 	background: #fff;
 }
 .FormattingToolsCLR:hover {
-	border: 1px; 
+	border-color: #ccc;
 	background: #dee;
 }
 
@@ -245,7 +239,7 @@ a.MsgSubText, a.MsgSubText:visited {
 cite {
 	/* quote titles */
 	color: #202020;
-	font-size: 9pt;
+	font-size: 0.85rem;
 	font-weight: bold;
 	margin-left: 20px;
 	display: block;
@@ -308,24 +302,20 @@ blockquote blockquote blockquote {
 	font-weight: bold;
 }
 
-.brdrNormal, td.tabItop, td.tabImid, td.tabIbot {
-	border: #000;
-	border-style: solid;
-	border-left-width: 0;
-	border-top-width: 0;
-	border-right-width: 0;
-	border-bottom-width: 1px;
+.brdrNormal,
+td.tabItop,
+td.tabImid,
+td.tabIbot {
+	border-bottom: 1px solid #000;
 	background-repeat: repeat;
 	background-position: top;
 }
 
-.brdrSelected, td.tabAmid, td.tabAmid, td.tabAbot {
-	border: #000;
-	border-style: solid;
-	border-left-width: 0;
-	border-top-width: 0;
-	border-right-width: 0;
-	border-bottom-width: 0;
+.brdrSelected,
+td.tabAtop,
+td.tabAmid,
+td.tabAbot {
+	border: 0;
 	background-repeat: repeat;
 	background-position: top;
 }
@@ -337,22 +327,36 @@ form {
 
 img {
         border: 0;
-        max-width: 800px;
-        transition:all 0.5s ease-out;
+	max-width: 800px;
+/*	max-width: 100%;
+	height: auto;
+*/
+	transition: all 0.5s ease-out;
 }
 img:hover {
     transform: scale(1.05);
 }
+/*
+img[src*="post_"],
+img[src*="msg_"],
+img[src*="new_"],
+img[src*="tree_"],
+img[src*="flat_"],
+img[src*="show_"],
+img[src*="homepage"] {
+    transform: scale(1.15);
+}
+*/
 
 figcaption {
         font-style: italic;
         font-variant: small-caps;
-        font-size: smaller;
+        font-size: 0.85rem;
 }
 
 a[href^="mailto:"] {
 	background: url({THEME_IMAGE_ROOT}/email.png) no-repeat right center;
-	padding-right:17px;
+	padding-right: 17px;
 }
 
 .StClr {
@@ -367,7 +371,7 @@ a[href^="mailto:"] {
 
 .ModOpt, .ModOpt a {
 	color: #a8b1b8;
-	font-size: x-small;
+	font-size: 0.8rem;
 	text-align: right;
 }
 
@@ -393,8 +397,7 @@ a[href^="mailto:"] {
 
 .MsgR3 {
 	background: #f4f4f4;
-	padding: 1ex;
-	padding-top: 2ex;
+	padding: 2ex 1ex 1ex;
 }
 
 .mnavMsg {
@@ -411,7 +414,7 @@ a[href^="mailto:"] {
 }
 
 font.lg {
-	font-size: 10pt;
+	font-size: 1rem;
 }
 
 td.tt {
@@ -430,11 +433,11 @@ table.tt {
 
 a.big:link, a.big:active, a.big:visited {
 	color: #069;
-	font-size: 11pt;
+	font-size: 1.1rem
 }
 
 .small, a.small:link, a.small:active, a.small:visited {
-	font-size: 9pt;
+	font-size: 0.85rem;
 	font-weight: normal;
 }
 
@@ -448,7 +451,7 @@ a:hover, a.big:hover, td.msgud a:hover, td.msgot a:hover {
 
 td.msgud, td.msgot, td.msgot a, div.ctags {
 	color: #202020;
-	font-size: 8pt;
+	font-size: 0.8rem;
 	vertical-align: top;
 	width: 33%;
 	white-space: nowrap;
@@ -469,7 +472,7 @@ div.ctags {
 }
 
 legend {
-	font-size: 11pt;
+	font-size: 1.1rem;
 	font-weight: bold;
 	background-color: #fff;
 	border: 1px solid #aebdc4;
@@ -526,9 +529,7 @@ a.tabON:link, a.tabON:active, a.tabON:visited, a.tabON:hover {
 }
 
 div.tabT {
-	padding: 1px;
-        padding-left: 10px;
-        padding-right: 10px;
+	padding: 1px 10px;
 }
 
 table.tab {
@@ -538,7 +539,7 @@ table.tab {
 .curtime {
 	border: 1px solid #aebdc4;
 	vertical-align: middle;
-	padding: 1px 3px 1px 3px;
+	padding: 1px 3px;
 }
 
 td.pmSn {
@@ -600,14 +601,13 @@ td.permNO {
 }
 
 font.regEW {
-	font-size: xx-small;
+	font-size: 0.7rem;
 	color: #050;
 	font-weight: bold;
 }
 
 td.repI {
-	padding: 5px;
-	padding-left: 20px;
+	padding: 5px 5px 5px 20px;
 }
 
 table.pad {
@@ -616,7 +616,7 @@ table.pad {
 }
 
 font.selmsgInd {
-	font-size: xx-small;
+	font-size: 0.7rem;
 	font-weight: bold;
 	text-decoration: none;
 }
@@ -630,7 +630,7 @@ div.pre {
 	font-family: monospace;
 	padding: 5px;
 	border: 1px blue dashed;
-	font-size: 10pt;
+	font-size: 1rem;
 	white-space: pre;
 	background: #fafafa;
 	overflow: auto;
@@ -639,7 +639,7 @@ div.pre {
 
 /* Code formatting. */
 pre { white-space: pre-wrap; }
-.codehead, .codehead a { color: #202020; background: #e9e9e9; font-size: xx-small; font-weight:bold; }
+.codehead, .codehead a { color: #202020; background: #e9e9e9; font-size: 0.7rem; font-weight:bold; }
 html pre.prettyprint { border:none; padding: 0; margin: 5px;} 
 
 a.big:active, a:active, a.CatLink:active, a.UserControlPanel:active, a.thLnk:active, 
@@ -670,13 +670,13 @@ img.r {
 .signature {
 	border-top: 1px dotted #a0a0a0;
 	color: #202020;
-	font-size: 8pt;
+	font-size: 0.8rem;
 }
 
 .header {color:#fff; background:#5478a4;}
 .header a {color:#fff; text-decoration:none;}
-.headtitle {padding: 10px; font-size:xx-large; font-weight:bold; text-decoration:none;}
-.headdescr {padding: 20px 10px 0px 20px; color:#eee; font-size:small;}
+.headtitle {padding: 10px; font-size: 1.5rem; font-weight:bold; text-decoration:none;}
+.headdescr {padding: 20px 10px 0 20px; color: #eee; font-size: 0.9rem;}
 .headsearch {padding: 0 0 10px 20px; font-size: small; font-weight:bold; float:right; white-space: nowrap;}
 
 /* Make textareas's resizable (jQuery UI). */
@@ -717,7 +717,7 @@ div.ctb {text-align: center; clear: both;}
 div.ctb table {margin: 0 auto; text-align: left;}
 div.ip { overflow: auto; margin: 0; padding: 2px; width: 600px; height: 400px; }
 span.vt { padding-left: 20px; }
-table.icqCP { font-family: arial, sans-serif; font-size: smaller; border: 0; }
+table.icqCP { font-family: arial, sans-serif; font-size: 0.85rem; border: 0; }
 div.pmL { padding-top: 2px; }
 table.ucPW { width: 175px; }
 
@@ -760,7 +760,7 @@ table.ucPW { width: 175px; }
 /* Calendar. */
 table.calendar {border-left:1px solid #999; }
 tr.calendar-row {}
-td.calendar-day {min-height:80px; font-size:11px; position:relative; } * html div.calendar-day { height:80px; }
+td.calendar-day {min-height:80px; font-size: 0.9rem; position:relative; } * html div.calendar-day { height:80px; }
 td.calendar-day:hover {background:#eceff5; }
 td.calendar-day-np {background:#eee; min-height:80px; } * html div.calendar-day-np { height:80px; }
 td.calendar-day-head {background:#ccc; font-weight:bold; text-align:center; width:120px; padding:5px; border-bottom:1px solid #999; border-top:1px solid #999; border-right:1px solid #999; }
@@ -773,16 +773,14 @@ input.button:link, input.button:visited, input.button {
 	border-color:#ccc #b4b2b4 #ccc #b4b2b4;
 	position: relative;
 	cursor: pointer;
-	-moz-border-radius: 6px;
-	-webkit-border-radius: 6px;
-	-moz-box-shadow: 0 1px 3px rgba(0,0,0,0.6);
-	-webkit-box-shadow: 0 1px 3px rgba(0,0,0,0.6);
+	border-radius: 6px;
+	box-shadow: 0 1px 3px rgba(0,0,0,0.6);
 }
-input.button:hover, input.button:hover {
+input.button:hover {
 	background:#e2e2e2 url({THEME_IMAGE_ROOT}/button.png) repeat-x scroll left -115px;
 	color:#000;
 }
-.small.button, .small.button:visited   { font-size: 11px; }
+.small.button, .small.button:visited   { font-size: 0.85rem; }
 
 /* Karma voting */
 a.karma {
@@ -816,7 +814,7 @@ a.down {
     background-color: #f4f4f4;
     padding: 0 10px 10px 10px;
     margin-top: 10px;
-    font-size: 10pt;
+    font-size: 1rem;
     line-height: 1.7;
     box-shadow: inset 0 0 10px #ccc;
 }
@@ -837,7 +835,7 @@ a.down {
 /* Responsive layout - hide the sidebar when the screen is less than 768px wide. */
 @media screen and (max-width: 768px) {
   .rightcolumn {
-    display:none;
+    display: none;
     width: 0%;
   }
   .leftcolumn {
