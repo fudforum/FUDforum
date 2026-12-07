@@ -5,7 +5,7 @@ WWW_ROOT=/var/www/html
 mkdir -p "$WWW_ROOT"
 cd "$WWW_ROOT"
 
-if [ -e /gitrepo/create_fudforum_archive ]; then
+if [ -f /gitrepo/create_fudforum_archive ]; then
     echo "Build FUDforum installer..."
     cp /gitrepo/install.php .
     php /gitrepo/create_fudforum_archive /gitrepo/install 1 > fudforum_archive
