@@ -1,5 +1,5 @@
 /**
-* copyright            : (C) 2001-2022 Advanced Internet Designs Inc.
+* copyright            : (C) 2001-2026 Advanced Internet Designs Inc.
 * email                : forum@prohost.org
 * $Id$
 *
@@ -8,8 +8,8 @@
 * Free Software Foundation; version 2 of the License.
 **/
 
-// All of FUDforum's date formatting is defined in this file, which are automatically included by the compiler.
-// TODO: Since PHP is deprecating strftime(), the below formats will be changed soon.
+// All of FUDforum's date formats are defined in this file and automatically included by the compiler.
+// Legacy strftime() format specifiers are converted by print_date() to IntlDateFormatter formats.
 
 {SECTION: last_post_date date of the last post}
 {DATE: r[10] %a, %d %B %Y %H:%M}

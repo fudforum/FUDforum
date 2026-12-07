@@ -9,7 +9,7 @@
 * Free Software Foundation; version 2 of the License.
 **/
 
-$FORUM_VERSION = '3.2.1';
+$FORUM_VERSION = '3.2.2';
 
 ignore_user_abort('1');
 
@@ -101,15 +101,15 @@ function get_ip()
  */
 function print_date($format, $date) {
 
-	if (extension_loaded('intl')) {
-		// Convert old strftime format to Intl format.
-		$search  = array('%Z', '%Y', '%a', '%B',   '%b',  '%d', '%H', '%M', '%S');
-		$replace = array('z',  'y',  'E',  'LLLL', 'LLL', 'dd', 'HH', 'mm', 'ss');
-		$format  = str_replace($search, $replace, $format);
+	// Templates use the old strftime() format.
+	$search  = array('%Z', '%Y', '%a', '%B', '%b', '%d', '%H', '%M', '%S');
+	$original_format = $format;
 
-		//$tz  = date_default_timezone_get();
-		//$loc = locale_get_default();
-		//echo "TZ=[". $tz ."] LOC=[". $loc ."] DATE=[". $date ."] FORMAT=[". $format ."]<hr>";
+	if (extension_loaded('intl')) {
+		// Convert to IntlDateFormatter format.
+		$replace = array('z', 'yyyy', 'EEE', 'LLLL', 'LLL', 'dd', 'HH', 'mm', 'ss');
+
+		$format  = str_replace($search, $replace, $format);
 
 		$datefmt = datefmt_create(
 		    null,   // locale_get_default(),
@@ -117,14 +117,18 @@ function print_date($format, $date) {
 		    0,      // IntlDateFormatter::NONE,
 		    null,   // date_default_timezone_get(),
 		    null,   // IntlDateFormatter::GREGORIAN,
-		    $format // ex. 'E dd MMMM yyyy HH:mm'
+		    $format // ex. 'EEE, dd MMMM yyyy HH:mm'
 		  );
 
-		return datefmt_format($datefmt , $date);
-	} else {
-		// Fall back to deprecated strftime().
-		return strftime($format, $date);
+		if ($datefmt !== false) {
+			return datefmt_format($datefmt, $date);
+		}
 	}
+
+	// Fallback when Intl is unavailable or formatter creation fails.
+	$replace = array('T', 'Y', 'D', 'F', 'M', 'd', 'H', 'i', 's');
+	$format = str_replace($search, $replace, $original_format);
+	return date($format, $date);
 }
 
 /** Prepare string for use in an SEO URL - inspired by MediaWiki's wfUrlencode(). */
