@@ -202,7 +202,6 @@ class DropboxUploader {
 
         $data  = curl_exec($ch);
         $error = sprintf('Curl error: (#%d) %s', curl_errno($ch), curl_error($ch));
-        curl_close($ch);
 
         if ($data === FALSE) {
             throw new Exception($error, self::CODE_CURL_ERROR);
