@@ -390,6 +390,8 @@ polllist_vote:Glasuj
 polllist_view_results:Ogled rezultatov
 polllist_action:Dejanje
 polllist_update:<a href="{TEMPLATE: polllist_update_lnk}">Pregledovanje razpoložljivih anket</a>
+userinfo_polls:Ankete:
+show_pollist:Ankete
 search_and:IN
 search_or:ALI
 search_relevance_order:Ustreznost
