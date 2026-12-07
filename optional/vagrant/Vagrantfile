@@ -18,6 +18,6 @@ Vagrant.configure("2") do |config|
   #   group: "www-data",
   #   mount_options: ["dmode=775", "fmode=664"]
 
-  config.vm.provision "shell", path: "server_setup.sh"
-  config.vm.provision "shell", path: "forum_setup.sh"
+  config.vm.provision "shell", name: "server", path: "server_setup.sh"
+  config.vm.provision "shell", name: "forum", path: "forum_setup.sh"
 end

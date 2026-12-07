@@ -73,8 +73,9 @@ vagrant up
 # SSH into the VM
 vagrant ssh
 
-# Re-run provisioning
-vagrant provision
+# Re-run selected provisioning steps
+vagrant provision --provision-with server
+vagrant provision --provision-with forum
 
 # Restart
 vagrant reload
