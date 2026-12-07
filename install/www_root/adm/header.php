@@ -168,15 +168,6 @@ jQuery(document).ready(function() {
 	<ul class="menu">
 	<li><a title="Perform consistency check" href="consist.php?<?php echo __adm_rsid; ?>">Forum Consistency</a></li>
 	<li><a title="Reindex your forum messages" href="indexdb.php?<?php echo __adm_rsid; ?>">Rebuild Search Index</a></li>
-<?php if (defined('fud_debug')) { ?>
-	<li><a title="Rebuild messages" href="compact.php?<?php echo __adm_rsid; ?>">Rebuild Messages</a></li>
-<?php } ?>
-<?php if (defined('fud_debug') && strncasecmp('win', PHP_OS, 3)) {	/* Not for Windows. */ ?>
-		<li><a title="Secure your forum's files" href="admlock.php?<?php echo __adm_rsid; ?>">Lock/Unlock Forum Files</a></li>
-<?php } ?>
-<?php if (defined('fud_debug') && defined('__dbtype__') && __dbtype__ == 'mysql') { ?>
-	<li><a title="Change the character set of your database tables" href="admmysql.php?<?php echo __adm_rsid; ?>">MySQL Charset Changer</a></li>
-<?php } ?>
 	</ul>
 	<br />
 
@@ -186,6 +177,20 @@ jQuery(document).ready(function() {
 	<li><a title="Restore a forum backup" href="admimport.php?<?php echo __adm_rsid; ?>">Import forum data</a></li>
 	</ul>
 	<br />
+
+<?php if (defined('fud_debug')) { ?>
+	<span class="linkgroup">Develop/Debug</span>
+	<ul class="menu">
+	<li><a title="Rebuild messages" href="compact.php?<?php echo __adm_rsid; ?>">Rebuild Messages</a></li>
+   <?php if (strncasecmp('win', PHP_OS, 3)) {	/* Not for Windows. */ ?>
+		<li><a title="Secure your forum's files" href="admlock.php?<?php echo __adm_rsid; ?>">Lock/Unlock Forum Files</a></li>
+   <?php } ?>
+	<li><a title="Test DB Driver" href="admsqltest.php?<?php echo __adm_rsid; ?>">Test DB Driver</a></li>
+   <?php if (defined('__dbtype__') && __dbtype__ == 'mysql') { ?>
+	<li><a title="Change the character set of your database tables" href="admmysql.php?<?php echo __adm_rsid; ?>">MySQL Charset Changer</a></li>
+   <?php } ?>
+<?php } ?>
+
 </td></tr>
 </table>
 </td>

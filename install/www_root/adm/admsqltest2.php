@@ -1,6 +1,6 @@
 <?php
 /**
-* copyright            : (C) 2001-2012 Advanced Internet Designs Inc.
+* copyright            : (C) 2001-2026 Advanced Internet Designs Inc.
 * email                : forum@prohost.org
 * $Id$
 *
@@ -13,7 +13,11 @@
 if (!function_exists('fud_sql_error_handler')) {
 	function fud_sql_error_handler($query, $error_string, $error_number, $server_version)
 	{
-		pf('<hr>ERROR: '. $error_number .': '. $error_string .'<br />QUERY: <pre>'. $query .'</pre><hr>');
+		pf('<hr>ERROR: '. (int)$error_number .': '.
+			htmlspecialchars($error_string, ENT_QUOTES, 'UTF-8').
+			'<br />QUERY: <pre>'. htmlspecialchars($query, ENT_QUOTES, 'UTF-8').
+			'</pre><hr>'
+		);
 		throw new Exception($error_string);
 	}
 }
@@ -25,32 +29,36 @@ error_reporting(-1);
 // Run from command line?
 if (php_sapi_name() == 'cli') {
 	if (empty($_SERVER['argv'][1])) {
-		echo "Usage: php admsqltest2.php DATA_DIR /path/to/dump_file\n";
+		echo "Usage: php admsqltest2.php DATA_DIR HOST DBTYPE DBNAME DBUSER DBPASSWORD\n";
 		die();
 	}
-	$_POST['DATA_DIR']          = $_SERVER['argv'][1];
-	$_POST['DBHOST']            = $_SERVER['argv'][2];
-	$_POST['DBHOST_DBTYPE']     = $_SERVER['argv'][3];
-	$_POST['DBHOST_DBNAME']     = $_SERVER['argv'][4];
-	$_POST['DBHOST_USER']       = $_SERVER['argv'][5];
-	$_POST['DBHOST_PASSWORD']   = $_SERVER['argv'][6];
+	$_POST['CF_DATA_DIR']         = $_SERVER['argv'][1];
+	$_POST['CF_DBHOST']           = $_SERVER['argv'][2];
+	$_POST['CF_DBHOST_DBTYPE']    = $_SERVER['argv'][3];
+	$_POST['CF_DBHOST_DBNAME']    = $_SERVER['argv'][4];
+	$_POST['CF_DBHOST_USER']      = $_SERVER['argv'][5];
+	$_POST['CF_DBHOST_PASSWORD']  = $_SERVER['argv'][6];
 }
 
-if (empty($_POST['DATA_DIR']) || strpos($_POST['DATA_DIR'], '://') !== false || !is_dir($_POST['DATA_DIR'])) {
-	die('Go away!');
-}
-if (empty($_POST['CF_DBHOST_DBTYPE']) || !preg_match('/^[a-z0-9_]+$/', $_POST['CF_DBHOST_DBTYPE'])) {
-	die('Go away!');
-}
-
-$GLOBALS['DATA_DIR']          = $_POST['DATA_DIR'];
 $GLOBALS['FUD_OPT_1']         = 0;
+$GLOBALS['DATA_DIR']          = $_POST['CF_DATA_DIR'];
 $GLOBALS['DBHOST']            = $_POST['CF_DBHOST'];
 $GLOBALS['DBHOST_DBTYPE']     = $_POST['CF_DBHOST_DBTYPE'];
 $GLOBALS['DBHOST_DBNAME']     = $_POST['CF_DBHOST_DBNAME'];
 $GLOBALS['DBHOST_USER']       = $_POST['CF_DBHOST_USER'];
 $GLOBALS['DBHOST_PASSWORD']   = $_POST['CF_DBHOST_PASSWORD'];
 $GLOBALS['DBHOST_TBL_PREFIX'] = $_POST['CF_DBHOST_TBL_PREFIX'];
+
+// Basic validation before we proceed.
+if (!is_string($DATA_DIR) || $DATA_DIR === '' ||  strpos($DATA_DIR, '://') !== false || !is_dir($DATA_DIR)) {
+	die('Go away!');
+}
+if (!is_string($DBHOST_DBTYPE) || !preg_match('/^[a-z0-9_]+$/D', $DBHOST_DBTYPE)) {
+	die('Go away!');
+}
+if (!is_string($DBHOST_TBL_PREFIX) || ($DBHOST_TBL_PREFIX !== '' && !preg_match('/^[a-z0-9_]+$/D', $DBHOST_TBL_PREFIX))) {
+	die('Invalid database table prefix.');
+}
 
 // Load common ACP functions.
 include $GLOBALS['DATA_DIR'] .'include/adm_common.inc';
@@ -70,7 +78,7 @@ pf();
 
 /* Load FUDforum's DBA driver. */
 pf('Loading DBA class...');
-include_once '../include/dbadmin.inc';
+include_once $GLOBALS['DATA_DIR'] .'include/dbadmin.inc';
 
 /* Cleanup failed previous runs. */
 drop_table($tab, true);
@@ -286,7 +294,8 @@ foreach( get_fud_table_list() as $tbl) {
 
 /* get_fud_col_list() - Return a list of columns for a spesific table. */
 pf('List columns...');
-$data = '';
+$data1 = '';
+$data2 = '';
 foreach( get_fud_col_list($tab) as $col => $col_details) {
 	// pf(' > ['. $col .']');
 	// var_dump($col_details);
