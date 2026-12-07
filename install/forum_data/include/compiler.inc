@@ -609,7 +609,8 @@ function parse_msgs($file)
 
 		// Encode message text (without sections) to ensure they don't break our templates.
 		// NOTE: DON'T ENCODE DOUBLE QUOTES (") USED IN HTML (for example <a href="">).
-		$msg = str_replace("'", "\\'", $msg);
+		// SINGLE QUOTES CANNOT SIMPLY BE ESCAPED WITH \' AS THEY WILL SHOW ON INTERFACE.
+		$msg = str_replace('\'', '&#39;', $msg);
 
 		// Re-insert {sections}.
 		if( is_array($sections)) {

@@ -57,6 +57,7 @@ function send_email($from, $to, $subj, $body, $header='', $munge_newlines=1)
 	$body = str_replace("\r", '', $body);
 	if ($munge_newlines) {
 		$body = str_replace('\n', "\n", $body);
+		$body = html_entity_decode($body, ENT_QUOTES, 'UTF-8');	// Decode &#39; to "'"
 	}
 
 	// Call PRE mail plugins.
