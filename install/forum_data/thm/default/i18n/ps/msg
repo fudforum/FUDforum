@@ -5,6 +5,7 @@
 # Author: Amjad Khan
 # Author: Baloch Khan
 # Author: Ibrahim khashrowdi
+# Author: O.sediqi93
 # Author: باران
 # Author: شاه زمان پټان
 
@@ -283,7 +284,7 @@ register_month:مياشت
 register_year:کال
 register_gender:جنسيت:
 register_bio:ژوندليک:
-register_prefs:غوره‌توبونه
+register_prefs:پرمخللي تنځیمات
 register_sig:لاسليک:
 register_reset:له‌سره‌اوڼل
 register_def_thread_view:د سکالو تلواله کتل:
