@@ -49,7 +49,7 @@ ignore_user:د دې کارن ټول پيغامونه له پامه غورځول
 im_facebook:فيسبوک:
 im_yahoo:ياهو مېسېنجر:
 image:انځور:
-index_forum:فورم
+index_forum:ټولنځی
 index_new_posts:د وروستۍ لوستنې راهيسې نوي پيغامونه
 index_no_new_posts:د وروستۍ لوستنې راهيسې هېڅ نوي پيغامونه نشته
 index_url_redirection:مخگرځونه
@@ -284,7 +284,7 @@ register_month:مياشت
 register_year:کال
 register_gender:جنسيت:
 register_bio:ژوندليک:
-register_prefs:پرمخللي تنځیمات
+register_prefs:غوره‌توبونه
 register_sig:لاسليک:
 register_reset:له‌سره‌اوڼل
 register_def_thread_view:د سکالو تلواله کتل:
@@ -392,7 +392,7 @@ report_give_reason:مهرباني وکړئ لامل يې وليکئ چې ولې 
 report_submit_report:راپور سپارل
 search_entire_msg:ټول پیغام
 search_subject_only:يوازې سکالو
-search_forum:فورم
+search_forum:ټولنځی
 search_posted_on:خپور شوی په
 search_no_results:هېڅ پايلې نشته
 search_spell_suggestions:ستاسو موخه دا ده:
@@ -655,7 +655,7 @@ register_max_sig_len:ڈیر اوږدوالی:
 register_turing:تایید:
 register_err_turing:تاييدول نابرياله شول. مهرباني وکړئ بيا هڅه وکړئ.
 modque_cat:وېشنيزه
-modque_forum:فورم
+modque_forum:ټولنځی
 idx_compact_forum_row:شته فورمونه:
 mmd_del_title:سکالوگانې ړنگول
 mmd_mov_title:سکالوگانې لېږدول
