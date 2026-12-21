@@ -1,0 +1,1162 @@
+# Messages for Saraiki (Arabic script) (سرائیکی)
+# Exported from translatewiki.net
+# Author: Saraiki
+# Author: Tauqeerkhansurani
+
+action:کم
+add_to_buddy_list:دوستاں دی فہرست وچ شامل کرو
+admin:ایڈمن
+admin_control_panel:انتظامیہ
+administrator:ایڈمن
+attachment:نتھی:
+avatar:اوتار:
+average_post_count:{PLURAL: u->posted_msg_count|$1 پیغام|$1 پیغام} ({PLURAL: avg|$1 اوسط پیغام|$1 اوسط پیغام})
+biography:سوانح حیات:
+birth_date:تریخ پیدائش:
+by:کنوں:
+by_mod:منتظم ولوں
+current_time:موجودہ وقت
+custom_avatar_queue:حسب ضرورت اوتار قطار
+date_posted:پوسٹ کرݨ دی تاریخ
+date_registered:رجسٹریشن دی تاریخ:
+download_counter:{PLURAL: v[3]|$1 واری|$1 واری} ڈاؤن لوڈ تھیا
+pmsg_download_counter:{PLURAL: r->dlcount|$1 واری|$1 واری} ڈاؤن لوڈ تھیا
+email:ای میل:
+email_to_friend:دوست کوں ای میل کرو
+email_to_friend_desc:ایں صفحے دا URL ای میل دے ذریعے اپݨے دوستاں کوں بھیجو
+email_user:صارف کوں ای میل پیغام بھیجو
+faq:مدد
+first_unread_msg:نہ پڑھے ڳئے پیغاماں تے ونڄو
+first_unread_msg_desc:ایں موضوع وچ پہلے نہ پڑھے ڳئے پیغام تے ونڄو
+flat_view:طے شدہ سادہ منظر تے واپس ونڄو
+forum:فورم:
+forum_icon:فورم آئی کان
+forum_new_messages:نویں سنیہے
+forum_none_messages:صرف رجسٹرڈ فورم ارکان پڑھے تے نہ پڑھے ڳئے پیغاماں دا حساب رکھ سڳدے ہن
+forum_old_messages:نواں سنیہا کوئی کائنی
+from:توں:
+gender:جنس:
+go:ڄلو
+goto_next_msg:اڳلے سنیہے تے ون٘ڄو
+goto_prev_msg:پچھلے سنیہے کوں ݙیکھو
+home:گھر
+homepage:مرکزی ورقہ
+icq_control_panel:آئی سی کیو آن لائن-سنیہا پینل
+icq_message_form:آئی سی کیو سنیہا فارم:
+ignore_user:ایں صارف دے سارے پیغام نظر انداز کرو
+im_facebook:فیس بک:
+im_yahoo:یاہو میسنجر:
+image:تصویر:
+index_forum:فورم
+index_new_posts:آخری پڑھݨ دے بعد نویں پیغام
+index_no_new_posts:آخری پڑھݨ دے بعد کوئی نواں پیغام کائنی
+index_url_redirection:ری ڈائریکشن
+interests:دلچسپیاں:
+last_post:چھیکڑی سنیہا
+last_thread_msg:ایں موضوع دے آخری پیغام تے ونڄو
+legend:مہاندرا
+location:محل وقوع:
+lock_thread:موضوع بند کرو
+locked:بند
+locked_with_new_posts:بند (نہ پڑھے ڳئے پیغاماں نال)
+logged_in_list:لاگ ان صارفاں دی فہرست
+login:لاگ ان تھیوو
+login_header:لاگ ان:
+logout:لاگ آؤٹ
+mark_all_read:سارے پیغام پڑھے ہوئے نشان لاؤ
+mark_all_read_desc:تہاڈے سارے نہ پڑھے ڳئے پیغام پڑھے ہوئے نشان لائے ویسن
+members:ممبر
+calendar:کیلنڈر
+cal_goto_date:ٹپ مارو:
+cal_day_heading:ݙینہہ دے واقعات
+cal_no_events:ݙینہہ واسطے کوئی واقعہ کائنی۔
+cal_update:فورم کیلنڈر ݙیکھدے پئے ہو
+cal_birthday:سالڳنڈھ: {VAR: user}
+cal_birthdays:{PLURAL: birthdays|$1 سالڳنڈھ|$1 سالڳنڈھاں}
+cal_birthday_age:({PLURAL: age|$1 سال|$1 سال} عمر).
+message:سنیہا
+message_counter:ساݙے صارفاں کل <b>{PLURAL: post_count|$1 پیغام|$1 پیغام}</b> <b>{PLURAL: topic_count|$1 موضوع|$1 موضوع}</b> وچ پوسٹ کیتے ہن
+message_index:پیغام اشاریہ
+message_index_desc:پیغاماں دی فہرست ݙیکھو
+minimize_category:زمرہ گھٹ کرو
+minimize_message:پیغام گھٹ کرو
+moderation_queue:نظم و ضبط قطار
+moderator:منتظم
+moderator_of:ایندے منتظم:
+moderator_options:منتظم اختیارات
+moderators:{PLURAL: modcount|منتظم|منتظمین}
+more_unread_messages:ودھ نہ پڑھے ڳئے پیغام
+more_unread_messages_desc:ودھ نہ پڑھے ڳئے پیغام ݙکھاؤ تے ہݨ ݙکھائے ویندے پیغاماں کوں پڑھیا نشان لاؤ
+move_thread:ٹورو
+moved:ٻئے فورم وچ منتقل
+moved_thread_message:اے موضوع ٻئے فورم وچ منتقل کر ݙتا ڳیا ہے
+na:n/a
+new_posts:نویں سنیہے
+new_private_messages:تہاڈے <span class="GenTextRed">({VAR: c})</span> نہ پڑھے ڳئے {PLURAL: c|نجی پیغام|نجی پیغام} ہن
+new_thread:نواں موضوع بݨاؤ
+newest_user:سب توں نواں رجسٹرڈ صارف ہے
+next_page:اڳلا ورقہ
+next_thread:اڳلا موضوع:
+no_messages:ایں فورم وچ کوئی پیغام کائنی۔<br />ایں فورم وچ موضوع پوسٹ کرݨ آلے پہلے بݨو۔
+no_msg_body:پیغام دا متن کائنی
+no_new_posts:کوئی نواں پیغام کائنی
+no_posts:کوئی سنیہا کائنی
+no_subscribed_forums:کوئی سبسکرائب کیتا فورم کائنی
+no_subscribed_threads:کوئی سبسکرائب کیتا موضوع کائنی
+no_bookmarked_threads:کوئی بک مارک کیتا موضوع کائنی
+no_unread_locked:اے موضوع بند کر ݙتا ڳیا ہے
+no_unread_msg:ایں موضوع وچ کوئی نہ پڑھیا پیغام کائنی
+no_unread_msg_unreg:پڑھے تے نہ پڑھے ڳئے پیغام صرف رجسٹرڈ صارفاں واسطے حساب وچ رکھے ویندے ہن
+num_pages:ورقے ({VAR: ttl_pg}):
+num_votes:{VAR: obj->total_votes} {PLURAL: obj->total_votes|ووٹ|ووٹ}
+occupation:پیشہ:
+off:بند
+on:تے
+page_timings:صفحہ بݨاوݨ وچ لڳا کل ویلا: {PLURAL: page_gen_time|$1 سیکنڈ}
+pm:نجی پیغام رسانی
+poll:پول:
+post_count:پیغام گنتی {VAR: u_pcount}
+post_count_l:سنیہا ڳیݨ:
+posts:سنیہا
+posts_c:سنیہا:
+prev_thread:پچھلا موضوع:
+usrinfo_private_message:ذاتی سنیہا:
+profile:کنٹرول پینل
+profile_desc:صارف کنٹرول پینل تے ونڄو
+rate_thread:موضوع درجہ ݙیو
+rating:درجہ بندی
+rating_track:موضوع <b>{VAR: thr->subject}</b> واسطے درجہ بندیاں سنبھالو:
+refresh_list:فہرست تازہ کرو
+register:رجسٹر
+registered:رجسٹرڈ:
+registered_on:{TEMPLATE: registered_on_date} تے رجسٹرڈ
+replies:ڄواب
+report_to_mod:پیغام منتظم کوں رپورٹ کرو
+reported_messages:رپورٹ کیتے ڳئے پیغام
+reveal_all_posts:{VAR: user_login} دے سارے پیغام ظاہر کرو
+reveal_post:پیغام ظاہر کرو
+search:ڳولو
+sel_todays_posts:اج دے پیغام
+sel_todays_posts_desc:اج دے پیغام فلٹر چالو/بند کرو (صرف اج کیتے ڳئے پیغام ݙکھیسن)
+sel_unanswered_posts:جواب نہ ݙتے ڳئے پیغام
+sel_unanswered_posts_desc:جواب نہ ݙتے ڳئے پیغاماں دا فلٹر چالو/بند کرو (صرف او پیغام ݙکھیسن جنہاں دے جواب کائنی)
+sel_unread_messages:نہ پڑھے ڳئے پیغام
+sel_unread_messages_desc:نہ پڑھے ڳئے پیغاماں دا فلٹر چالو/بند کرو (صرف نہ پڑھے ڳئے پیغام ݙکھیسن)
+send:بھیڄو
+send_pm_desc:ایں صارف کوں نجی پیغام بھیجو
+sender_email:بھیجݨ آلے دی ای میل:
+sender_name:بھیجݨ آلے دا ناں:
+show_posts_by:ایندے پیغام ݙکھاؤ: {VAR: u_alias}
+size:سائز:
+status:حیثیت
+status_line:<b>{PLURAL: st_obj->online_users_reg|$1 رکن|$1 ارکان}</b>، <b>{PLURAL: st_obj->online_users_anon|$1 مہمان|$1 مہمان}</b> تے <b>{PLURAL: st_obj->online_users_hidden|$1 لکیا صارف|$1 لکے صارف}</b> آن لائن ہن
+sticky:چپچپا:
+stop_ignoring:ایں صارف کوں نظر انداز کرݨ بند کرو
+sub_to_thread:موضوع سبسکرائب کرو
+sub_to_thread_desc:ایں موضوع وچ نویں پیغاماں بارے اطلاع گھنو
+bookmark_thread:موضوع بک مارک کرو
+bookmark_thread_desc:اے موضوع اپݨے بک مارکس دی فہرست وچ شامل کرو
+subject:موضوع
+subscribe:سبسکرائب کرو
+subscribe_desc:جݙاں کوئی ایں فورم وچ نواں موضوع بݨاوے تاں اطلاعاں گھنو
+subscribed_forums:سبسکرائب کیتے فورم
+subscribed_forums_desc:سبسکرائب کیتے فورماں دا فلٹر چالو/بند کرو (صرف انہاں فورماں دے پیغام ݙکھیسن جنہاں کوں تساں سبسکرائب کیتا ہے)
+subscribed_threads:سبسکرائب کیتے موضوع
+subscribed_threads_desc:سبسکرائب کیتے موضوعاں دا فلٹر چالو/بند کرو (صرف انہاں موضوعاں دے پیغام ݙکھیسن جنہاں کوں تساں سبسکرائب کیتا ہے)
+bookmarked_threads:بک مارک کیتے موضوع
+switch_to_thread_view:ایں موضوع دے تھریڈڈ منظر تے ونڄو
+thread:موضوع:
+thread_announcement:اعلان:
+thread_first_unread_msg:ایں موضوع وچ پہلے نہ پڑھے ڳئے پیغام تے ونڄو
+thread_thread:موضوع
+threads:موضوعات
+time:ویلا
+todays_posts:اج دے پیغام
+todays_posts_desc:اج پوسٹ کیتے ڳئے سارے پیغام ݙکھاؤ
+un_ignore_user:ایں صارف دے پیغام نظر انداز کرݨ بند کرو
+unanswered_posts:جواب نہ ݙتے ڳئے پیغام
+unanswered_posts_desc:سارے پیغام ݙکھاؤ، جنہاں دے جواب کائنی
+unlock_thread:موضوع کھولو
+unread_msg:ایں موضوع وچ او پیغام ہن جیڑھے تساں ہالی نئیں پڑھے
+unread_msg_locked:نہ پڑھے ڳئے پیغاماں آلا بند موضوع
+unread_posts:نہ پڑھے ڳئے پیغام
+unread_posts_desc:سارے نہ پڑھے ڳئے پیغام ݙکھاؤ
+unsub_from_thread:موضوع ان سبسکرائب کرو
+unsub_from_thread_desc:ایں موضوع وچ نویں پیغاماں بارے اطلاعاں گھݨݨ بند کرو
+unbookmark_thread:بک مارکس توں ہٹاؤ
+unbookmark_thread_desc:اے موضوع اپݨے بک مارکس دی فہرست توں ہٹاؤ
+unsubscribe:اݨ سبسکرائب کرو
+unsubscribe_desc:فورم وچ نویں موضوعاں بارے اطلاعاں گھݨݨ بند کرو
+updated_on:تازہ کیتا ڳیا:
+user:ورتݨ آلا
+user_counter:ساݙے <b>{VAR: st_obj->user_count}</b> رجسٹرڈ {PLURAL: st_obj->user_count|صارف|صارف} ہن۔
+user_info:صارف معلومات
+user_info_l:صارف معلومات {VAR: u->alias}
+user_offline:{VAR: obj->login} ہݨ آف لائن ہے
+user_online:{VAR: obj->login} ہݨ آن لائن ہے
+usrinfo_last_post:چھیکڑی سنیہا:
+view_results:نتائج ݙیکھو
+views:ݙکھالے
+vote:{PLURAL: frm->n_rating|$1 ووٹ|$1 ووٹ}
+vote_button:ووٹ
+vote_for_thread:ووٹ
+was_moved_msg:<a href="{TEMPLATE: was_moved_msg_lnk}">{VAR: r[2]}</a> کوں منتظم نے <a href="{TEMPLATE: was_moved_msg_lnk2}">{VAR: r[12]}</a> وچ منتقل کر ݙتا ہے۔
+welcome_message:خوش آمدید <b>{VAR: usr->alias}</b>، تہاڈی آخری آمد {TEMPLATE: welcome_message_date} کوں ہئی
+what_ppl_doing:صارف سرگرمی
+reported_del_report:رپورٹ مٹاؤ
+reported_reason:سبب:
+reported_on:تے:
+reported_reported_by:رپورٹ کرݨ آلا:
+reported_reported_msg:رپورٹ کیتے ڳئے پیغام
+modque_pending_approval:منظوری دے منتظر پیغام
+modque_approve:منظور
+modque_delete:مٹاؤ
+modque_deleteall:صارف دے سارے مٹاؤ
+modque_no_message:منظوری دا منتظر کوئی پیغام کائنی
+pmsg_new_messages:نہ پڑھیا نجی پیغام
+pmsg_old_messages:پڑھیا نجی پیغام
+deny_recipt:رسید توں انکار کرو
+deny_recipt_desc:اے تصدیق نہ بھیجو جو تساں اے پیغام پڑھ گھدا ہے
+restore_to:ایندے وچ بحال کرو:
+move_to:ایندے وچ منتقل کرو:
+list_referes_referrals:حوالے
+list_referes_members:حوالہ ݙتے ڳئے ارکان
+list_referes_member:ممبر
+referals_none:ہالی کوئی حوالہ کائنی۔
+referals_refered_by:ایں ولوں حوالہ ݙتے ڳئے فورم ارکان: <b><a href="{TEMPLATE: referals_refered_by_lnk}" class="thLnk">{VAR: p_user[1]}</a></b>
+referals_post_count:پیغام گنتی
+referals_registered_on:رجسٹریشن دی تاریخ
+referals_action:عمل
+pmsg_all:یکے
+pmsg_none:کوئی وی کائنی
+folder:فولڈر:
+pmsg_replied:جواب ݙتا ڳیا
+pmsg_forwarded:اڳوں بھیجا ڳیا
+pmsg_subject:موضوع
+pmsg_author:مصنف
+pmsg_time:ویلا
+pmsg_selected:چݨو
+pmsg_delete:مٹاؤ
+cur_ppage_pm:نجی سنیہا:
+writing_pm:نجی پیغام لکھدے پئے ہو
+browsing_folder:<b>{VAR: folders[$folder_id]}</b> فولڈر ݙیکھدے پئے ہو
+inbox:ان باکس
+draft:ڈرافٹ
+sent:بھیجا
+trash:ردی دی ٹوکری
+msg_author:مصنف
+avatar_sel_form:اوتار چݨݨ دا فارم
+no_avatars:کوئی اوتار دستیاب کائنی
+month_1:جنوری
+month_2:فروری
+month_3:مارچ
+month_4:اپريل
+month_5:مئی
+month_6:جون
+month_7:جولائی
+month_8:اگست
+month_9:ستمبر
+month_10:اکتوبر
+month_11:نومبر
+month_12:دسمبر
+sunday:اتوار
+sunday_short:S
+monday:سون٘وار
+monday_short:سون٘وار
+tuesday:منگل
+tuesday_short:منگل
+wednesday:ٻُدھ
+wednesday_short:W
+thursday:خمیس
+thursday_short:خمیس
+friday:جمعہ
+friday_short:F
+saturday:چھݨ چھݨ
+saturday_short:S
+male:مرد
+female:تریمت
+unspecified:غیر متعین
+register_tree_view:درختی منظر پیغام تے موضوع فہرست
+register_msg_tree_view:سادہ موضوع فہرست/درختی پیغام فہرست
+register_tree_msg_view:درختی موضوع فہرست/سادہ پیغام فہرست
+register_flat_view:سادہ منظر پیغام تے موضوع فہرست
+use_forum_default:فورم دا طے شدہ استعمال کرو
+finduser_user_info:صارف معلومات
+finduser_by_login:لاگ ان نال:
+finduser_submit:لبھو
+finduser_no_such_user:ایہو جیہا کوئی صارف کائنی
+finduser_user:ورتݨ آلا
+finduser_postcount:پیغام گنتی
+finduser_joindate:شمولیت دی تاریخ
+finduser_action:عمل
+yes:جیا
+no:کو
+register_email:ای میل
+edit_time_limit:<b>ترمیم دی وقت حد</b>: {GVAR: EDIT_TIME_LIMIT} منٹ
+no_edit_time_limit:<b>ترمیم دی وقت حد</b>: لا محدود
+pmuserloc_login:لاگ ان:
+pmuserloc_submit:جمع کرواؤ
+pmuserloc_user:ورتݨ آلا
+pmuserloc_no_result:کوئی نتیجہ کائنی
+register_builtin:اندر بݨایا ڳیا
+register_specify_url:URL ݙیو
+register_uploaded:اوتار اپ لوڈ کرو
+register_login:لاگ ان:
+register_login_desc:او ناں جیندے نال تساں لاگ ان کرݨ تے ایں سائٹ تے سڄاݨے ونجݨ چاہندے ہو۔
+register_login_available:دستیاب
+register_login_taken:پہلے ای گھدا ڳیا ہے
+register_password:پاس ورڈ:
+register_password_desc:تہاڈے کھاتے دا پاس ورڈ۔ پاس ورڈ وݙے چھوٹے حروف دا حساس ہوندا ہے تے گھٹ توں گھٹ 6 حروف لمبا ہووݨا چاہیدا ہے۔
+register_conf_pass:پاس ورڈ دی تصدیق کرو:
+register_conf_pass_desc:مہربانی کر تے اپݨا پاس ورڈ ول درج کرو۔
+register_email_desc:تہاڈا ای میل پتہ۔ تساں تلے ترجیحات دے حصے وچ ایہنوں لکاوݨ چݨ سڳدے ہو۔
+register_name:ناں:
+register_name_desc:تہاݙا اصلی ناں
+register_your_pass:تہاݙا پاس ورڈ:
+register_update:اپ ݙیٹ
+register_avatar_type:اوتار دی قسم:
+register_del_avatar:اوتار مٹاؤ
+register_avatar:اوتار:
+register_sel_avatar:اوتار چُݨو
+register_custom_avatar_rules:حسب ضرورت اوتار اوں ویلے تائیں نظر نئیں آؤسی جݙاں تک منتظم منظور نہ کرے۔<br /><span class="SmallText">اوتار <b>{GVAR: CUSTOM_AVATAR_MAX_DIM} پکسل</b> توں وݙا نہ ہووݨا چاہیدا تے <b>jpg</b>، <b>gif</b> یا <b>png</b> فارمیٹ وچ ہووݨا چاہیدا ہے۔</span>
+register_custom_avatar_url:حسب ضرورت اوتار URL:
+register_preview:پیشگی ݙکھالا
+register_custom_avatar_upload:حسب ضرورت اوتار فائل:
+register_register:رجسٹر
+register_required:لوڑیندی معلومات
+register_required_desc:سارے خانے لوڑیندے ہن۔
+register_optional:اختیاری معلومات
+register_optional_desc:اے سفارش کیتی ویندی ہے جو تساں اپݨے پروفائل وچ کوئی ذاتی یا سڄاݨ آلی معلومات ظاہر نہ کرو۔ ساری معلومات عوامی طور تے دستیاب ہوسی۔
+register_location:محل وقوع:
+register_occupation:پیشہ:
+register_interests:دلچسپیاں:
+register_image:تصویر:
+register_icq:ICQ:
+register_facebook:Facebook ID:
+register_yahoo:Yahoo Messenger:
+register_homepage:مرکزی ورقہ:
+register_bday:تریخ پیدائش:
+register_bday_desc:جے تساں ڄمݨ دی تاریخ درج کرو، تاں ٻئے فورم ارکان اونکوں تہاڈے پروفائل وچ ݙیکھ سڳسن۔
+register_day:ݙینہ
+register_month:مہیناں
+register_year:سال
+register_gender:جنس:
+register_bio:سوانح:
+register_bio_desc:اپݨے بارے کجھ تفصیلاں، جیویں تہاڈیاں دلچسپیاں، نوکری، وغیرہ...
+register_prefs:ترجیحاں
+register_sig:دستخط:
+register_sig_desc:اختیاری دستخط، جیڑھا تہاڈے پیغاماں دے تلے نظر آؤسی۔
+register_reset:ولدا ٹھیک کرو
+register_def_thread_view:طے شدہ موضوع منظر:
+register_msg_per_page:فی صفحہ پیغام:
+register_show_sig:دستخط ݙکھاؤ:
+register_show_sig_desc:تہاکوں ٻئے فورم ارکان دے دستخط لکاوݨ یا ݙکھاوݨ ݙیندا ہے۔
+register_use_sig_default:طے شدہ طور تے دستخط استعمال کرو:
+register_use_sig_default_desc:اپݨے دستخط کوں ہر اوں پیغام نال آپے شامل کر ݙیو جیڑھا تساں پوسٹ کرو۔
+register_timezone:ویلے دا علاقہ:
+register_ignore_admin:انتظامی پیغام نظر انداز کرو:
+register_invisible_mode:غیر مرئی حالت:
+register_invisible_mode_desc:تہاڈی آن لائن حیثیت لکیندا ہے۔
+register_show_email:ای میل پتہ ݙکھاؤ:
+register_show_email_desc:اے آپشن چݨو جے تساں چاہندے ہو جو تہاڈا ای میل پتہ عوامی طور تے ݙکھایا ونڄے۔
+register_notification:طے شدہ طور تے اطلاع چݨو:
+register_notification_desc:جے اطلاع طے شدہ طور تے فعال ہے، تاں پوسٹ کرݨ ویلے ایہنوں بند کیتا ونج سڳدا ہے۔
+register_notify_method:اطلاع دا طریقہ چݨو:
+register_notify_method_desc:اپݨا پسندیدہ اطلاع طریقہ مقرر کرو یا اطلاعاں بند کرو (مثال دے طور تے جݙاں تساں چھٹی تے ونڄو)۔
+register_allow_email_msg:ای میل پیغاماں دی اجازت ݙیو:
+register_allow_email_msg_desc:ٻئے صارفاں کوں ایں فورم دے ذریعے تہاکوں ای میل بھیجݨ دی اجازت ݙیو۔
+buddy_status:حیثیت
+my_buddies:میرے دوست
+add_buddy:دوست شامل کرو
+add:شامل کرو
+buddy_search:اوں صارف دا لاگ ان درج کرو جنہکوں تساں شامل کرݨا چاہندے ہو۔
+member_search:یا رکن ڳولݨ واسطے <a href="javascript://" onclick="javascript: window_open('{ROOT}?t=pmuserloc&amp;{DEF: _rsid}')">رکن تلاش</a> استعمال کرو۔
+buddy_remove:ہٹاؤ
+post_normal:عام
+post_sticky:چپچپا
+post_annoncement:اعلان
+post_size:سائز
+post_color:رنگ
+post_font:فونٹ
+create_thread:موضوع بݨاؤ
+submit_reply:جواب جمع کراؤ
+edit_message:تبدیلیاں نافذ کرو
+apply_spell_changes:ہجے تبدیلیاں لاگو کرو
+post_preview:پیغام جھلک
+post_logedin_user:لاگ ان صارف:
+post_logout:لاگ آؤٹ
+post_passwd:پوسٹ کرݨ دا پاس ورڈ:
+post_poll:پول:
+post_create_poll:رائے شماری بݨاؤ
+post_poll_delete:مٹاؤ
+post_poll_edit:تبدیلی کرو
+post_mod_opt:منتظم اختیارات:
+post_thread_type:موضوع قسم:
+post_thread_expiry:موضوع ختم تھیوݨ:
+post_locked:موضوع بند
+post_icons:پیغام آئیکن:
+post_no_icon:کوئی آئیکن کائنی
+post_smiley:مسکراہٹ شارٹ کٹ:
+post_format_tools:فارمیٹنگ اوزار:
+post_upload_file:فائل اپ لوڈ کرو
+post_file_del:مٹاؤ
+post_file_name:ناں
+post_file_size:سائز
+file_attachments:فائل نال نتھی چیزاں:
+allowed_files:اجازت شدہ فائل توسیعات:
+max_file_size:زیادہ توں زیادہ فائل سائز:
+max_files_per_msg:فی پیغام زیادہ توں زیادہ فائلاں:
+post_notification:پوسٹ اطلاع
+include_sig:دستخط شامل کرو
+include_sig_desc:اپݨا پروفائل دستخط شامل کرو۔
+disable_smilies:ایں پیغام وچ مسکراہٹاں بند کرو
+spell_check_msg:پیغام دے ہجے جانچو
+post_form:پوسٹ فارم
+post_forum:فورم:
+post_title:عنوان:
+post_body:باڈی:
+post_options:اختیارات:
+post_preview_btn:پیغام جھلک
+post_diff_btn:فرق تبدیلیاں
+post_cancel_btn:منسوخ
+ignore_users:نظر انداز کیتے صارف
+add_ignore:نظر انداز آلا شامل کرو
+forum_terms:فورم شرائط
+forum_rules:<p>ایں فورم تے رجسٹریشن مفت ہے! اساں اصرار کریندے ہاں جو تساں تلے تفصیل نال ݙتے ڳئے اصولاں تے پالیسیاں دی پابندی کرو۔ جے تساں شرائط نال اتفاق کریندے ہو، تاں مہربانی کر تے صفحے دے اخیر وچ <b>اتفاق</b> بٹن دباؤ۔</p><p>حالانکہ ایں فورم دے منتظمین تے نگران سارے قابل اعتراض پیغام ایں فورم توں دور رکھݨ دی کوشش کرسن، ساݙے واسطے سارے پیغاماں دا جائزہ گھݨݨ ناممکن ہے۔ سارے پیغام مصنف دے خیالات ظاہر کریندے ہن، تے نہ فورم دے مالک تے نہ ترقی ݙیوݨ آلے کہیں پیغام دے مواد دے ذمہ دار ہوون گے۔</p><p>اتفاق بٹن تے کلک کر تے، تساں ضمانت ݙیندے ہو جو تساں ایہو جیہے پیغام پوسٹ نئیں کرو گے جیڑھے فحش، بازاری، جنسی رجحان آلے، نفرت انگیز، دھمکی آمیز ہوون، یا ٻئی طرحاں کہیں قانون دی خلاف ورزی کرن۔</p><p>ایں فورم دے مالکاں کوں حق ہے جو او کہیں وی وجہ توں کہیں موضوع کوں ہٹا، ترمیم، منتقل یا بند کر ݙیون۔</p>
+forum_rules_13:<p>13 سال توں گھٹ عمر دے سارے صارفاں کوں فورماں دی رکنیت حاصل کرݨ واسطے اپݨے والدین یا سرپرست توں اجازت گھݨݨی ہوسی۔ حالانکہ اساں 13 سال توں گھٹ ارکان دی شرکت دا خیر مقدم کریندے ہاں، اساں منگدے ہاں جو رکنیت ݙیوݨ توں پہلے والدین یا سرپرست دستخط شدہ اجازت فارم فیکس یا ڈاک دے ذریعے واپس بھیجن۔</p><p>جے تساں ساݙے اجازت فارم ملݨ توں پہلے رجسٹریشن عمل شروع کرݨا چاہندے ہو، تاں تلے <b>اتفاق</b> بٹن دباؤ۔ جے تساں رجسٹریشن منسوخ کرݨا چاہندے ہو، تاں فورماں دے اشاریے تے واپس ونڄݨ واسطے <b>اختلاف</b> دباؤ۔</p><p>اجازت فارم دی ہک نقل رجسٹریشن دے بعد پیش کیتی ویسی۔ رجسٹریشن عمل بارے ودھ معلومات واسطے، مہربانی کر تے <a href="mailto:{GVAR: ADMIN_EMAIL}">{GVAR: ADMIN_EMAIL}</a> کوں ای میل بھیجو۔</p>
+coppa_conf:COPPA تصدیق
+coppa_before:{TEMPLATE: coppa_date} توں پہلے
+coppa_after:{TEMPLATE: coppa_date} دے بعد
+coppa_link:او لنک کلک کرو جیڑھا تہاڈی ڄمݨ دی تاریخ نال میل کھاندا ہے
+coppa:<p>13 سال توں گھٹ عمر دا صارف رجسٹریشن مکمل کر سڳے، ایندے توں پہلے والدین یا سرپرست کوں دستخط شدہ اجازت فارم ایں فورم دے منتظم کوں ڈاک یا فیکس دے ذریعے بھیجݨا ہوسی۔</p><p>ودھ معلومات واسطے <a href="mailto:{GVAR: ADMIN_EMAIL}">{GVAR: ADMIN_EMAIL}</a> نال رابطہ کرو</p>
+prereg_info:فورم اصول
+prereg_agree:متفق
+prereg_disagree:اختلاف
+prereg_update:فورم اصول پڑھدے پئے ہو
+coppa_fax_instructions:والدین یا سرپرست واسطے ہدایات
+coppa_fax_instructions2:مہربانی کر تے اے صفحہ چھاپو، ایندے تے دستخط کرو، تے ایہنوں ساکوں ڈاک یا فیکس دے ذریعے واپس بھیجو۔
+coppa_fax_reg_form:رجسٹریشن فارم
+coppa_fax_sign:مہربانی کر تے تلے فارم تے دستخط کرو تے ساکوں بھیجو
+coppa_fax_conf:میں او معلومات ݙیکھ گھدی ہے جیڑھی میݙے ٻال فراہم کیتی ہے تے میں ویب سائٹ دی رازداری پالیسی پڑھ گھدی ہے۔
+coppa_fax_permission:جے تساں اجازت ݙیندے ہو تاں اتھاں دستخط کرو
+coppa_fax_no_permission:جے تساں چاہندے ہو جو کھاتہ مٹا ݙتا ونڄے تاں اتھاں دستخط کرو
+coppa_fax_parent_name:والدین/سرپرست دا پورا ناں:
+coppa_fax_relation:ٻال نال رشتہ:
+coppa_fax_telephone:ٹیلی فون:
+coppa_fax_email:ای میل پتہ:
+coppa_fax_date:تریخ:
+coppa_fax_questions:مہربانی کر تے کہیں سوال واسطے <a href="mailto:{GVAR: ADMIN_EMAIL}">{GVAR: ADMIN_EMAIL}</a> نال رابطہ کرو
+coppa_fax_login:لاگ ان تھیوو
+coppa_fax_passwd:پاس ورڈ
+coppa_fax_remail:ای میل
+coppa_fax_name:ناں
+login_not_logedin:تساں لاگ ان نئیں ہو۔ ایندی کئی وجوہات تھی سڳدیاں ہن:
+login_cookie_expired:تہاڈی کوکی ختم تھی ڳئی ہے، تے تہاکوں اپݨی کوکی نویں کرݨ واسطے لاگ ان کرݨا ہوسی۔
+login_perm_denied:تہاکوں گمنام صارف دے طور تے منگی ڳئی سہولت تے رسائی دی اجازت کائنی۔ تہاکوں لاگ ان کرݨا ہوسی۔
+login_want_to_register:رجسٹر کرݨا چاہندے ہو؟
+login_forgot_passwd:پاس ورڈ بھل ڳئے ہو
+login_use_cookie:کوکیز استعمال کرو<br /><span class="SmallText">جے تساں عوامی ٹرمینل استعمال کریندے پئے ہو، جیویں لائبریری وچ کمپیوٹر، تاں اے آپشن بند کرو۔</span>
+login_login:لاگ ان:
+login_login_btn:لاگ ان
+login_name_required:لاگ ان ناں لوڑیندا ہے
+login_passwd_required:پاس ورڈ لوڑیندا ہے
+login_invalid_radius:غلط لاگ ان/پاس ورڈ جوڑا
+login_or:یا...
+login_alternatives:ایں ذریعے لاگ ان کرو:
+reset_confirmation:رجسٹریشن واسطے شکریہ۔\n\nاپݨا کھاتہ فعال کرݨ واسطے مہربانی کر تے تلے ݙتے ڳئے URL تے ونڄو:\n\n{VAR: url}\n\nجیویں ای تہاڈا کھاتہ فعال تھیسی، تساں فورم وچ لاگ ان تھی ویسو تے مرکزی صفحے تے بھیج ݙتے ویسو۔
+reset_reset:سلام، تساں اپݨا پاس ورڈ ری سیٹ کرݨ دی درخواست کیتی ہے۔ عمل مکمل کرݨ واسطے مہربانی کر تے ایں URL تے ونڄو: {VAR: url} نوٹ: اے فورم پاس ورڈ ہک طرفہ انکرپٹڈ شکل وچ محفوظ کریندا ہے، ایں واسطے اساں تہاکوں تہاڈا اصل پاس ورڈ نئیں ݙے سڳدے۔
+rpasswd_invalid_passwd:غلط پاس ورڈ
+rpasswd_passwd_nomatch:پاس ورڈ میل نئیں کھاندے
+rpasswd_passwd_length:پاس ورڈ گھٹ توں گھٹ 6 حروف لمبا ہووݨا چاہیدا ہے
+reset_remind_pass:پاس ورڈ یاد دہانی
+reset_reset_conf:تہاڈا پاس ورڈ ری سیٹ کر تے تہاکوں بھیج ݙتا ویسی۔ جے تساں ہالی اپݨا ای میل پتہ تصدیق نئیں کیتا، تاں تصدیقی پیغام تہاڈے نویں پاس ورڈ نال ول بھیجا ویسی۔
+reset_error:ڈیٹابیس وچ ای میل پتہ کائنی لبھیا
+reset_update:پاس ورڈ ری سیٹ کرو
+rpasswd_change_pass:پاس ورڈ بدلو
+rpasswd_login:لاگ ان
+rpasswd_cur_pass:موجودہ پاس ورڈ:
+rpasswd_new_pass:نواں پاس ورڈ:
+rpasswd_conf_pass:پاس ورڈ دی تصدیق کرو:
+ruser_title:لاگ ان بدلݨ دا فارم
+ruser_change_user:اپݨا فورم لاگ ان بدلو
+ruser_cur_login:موجودہ لاگ ان:
+ruser_new_login:نواں لاگ ان:
+ruser_cur_pass:موجودہ پاس ورڈ:
+login_passwd:پاس ورڈ:
+reset_email:ای میل:
+reset_reset_button:پاس ورڈ ری سیٹ کرو
+rate_this_thread:درجہ ݙیو
+report_reporting_about:ایندے بارے رپورٹ:
+report_subject:موضوع:
+report_by:کنوں:
+report_posted_on:پوسٹ کرݨ دی تاریخ:
+report_give_reason:مہربانی کر تے وجہ ݙسو جو تساں اے پیغام کیوں رپورٹ کریندے پئے ہو:
+report_submit_report:رپورٹ جمع کراؤ
+search_entire_msg:پورا پیغام
+search_subject_only:صرف عنوان
+search_forum:فورم
+search_posted_on:پوسٹ کرݨ دی تاریخ
+search_no_results:کوئی نتیجہ کائنی
+search_spell_suggestions:کیا تہاڈا مطلب ہے:
+search_all_forums:سارے فورماں وچ ڳولو
+search_in_forum:فورم وچ ڳولو:
+search_forum_search:فورم تلاش
+move_thread_to:موضوع <b>{VAR: thr->subject}</b> ایندے وچ منتقل کرو:
+remail_email_topic:اے موضوع دوست کوں ای میل کرو
+remail_your_name:تہاݙا ناں:
+remail_your_email:تہاݙا ای میل:
+remail_friends_name:دوست دا ناں:
+remail_friends_email:دوست دا ای میل:
+remail_required:لوڑیندا
+remail_subject:موضوع:
+remail_message:سنیہا:
+remail_send_now:ہݨ ای میل بھیجو
+remail_anon_opt:اے پیغام اپݨی پسند دے میل کلائنٹ وچ نقل کرو تاں جو اپݨے دوستاں کوں بھیج سڳو۔
+remail_done:مکمل
+remail_sent_conf:تہاڈے دوست کوں {VAR-HTML: _POST['femail']} تے {VAR: data->subject} موضوع بارے ای میل کامیابی نال بھیج ݙتی ڳئی ہے۔
+remail_error:غلطی تھئی ہے
+mklist_type:قسم:
+mklist_option:اختیارات:
+mklist_additem:شے شامل کرو
+mklist_apply:لاگو کرو
+mklist_delete:مٹاؤ
+qbud_nick_name:عرفی ناں
+qbud_add_selected:چݨے ڳئے شامل کرو
+qbud_selected:چݨو
+qbud_no_buddies:چݨݨ واسطے کوئی دوست کائنی
+mklist_numerical:عددی
+mklist_aplha:الفا
+mklist_square:مربع
+mklist_disc:ڈسک
+mklist_circle:دائرہ
+mklist_close:بند کرو
+email_to:کوں:
+email_pg_title:ای میل
+email_subject:موضوع:
+email_body:باڈی:
+email_submit:ای میل
+ppost_quote_msg:{VAR: msg_to_list} نے {TEMPLATE: ppost_quote_msg_date} کوں لکھیا
+ppost_quote:اقتباس:
+ppost_to:کوں:
+ppost_from_buddy_list:دوستاں دی فہرست توں چݨو
+ppost_find_User:صارف ڳولو
+ppost_track_msg:ایں پیغام دی نگرانی کرو
+ppost_track_msg_desc:جݙاں اے پیغام پڑھیا ونڄے تاں میکوں اطلاع ݙیو (نجی پیغام دے ذریعے)۔
+ppost_send:بھیڄو
+ppost_save_draft:مسودہ محفوظ کرو
+poll_blank_option:تساں خالی اختیار شامل نئیں کر سڳدے۔
+poll_del_conf:جے تساں اے اختیار مٹاوݨا چاہندے ہو، تاں OK دباؤ
+poll_name:پول ناں:
+poll_timelimit:وقت حد:
+poll_maxiumvotes:زیادہ توں زیادہ ووٹ:
+poll_create:بݨاؤ
+poll_update:اپ ݙیٹ
+poll_disablesmilies:مسکراہٹاں بند کرو
+poll_create_poll:پول بݨاؤ
+poll_update_poll:پول اپ ڈیٹ کرو
+poll_delete:مٹاؤ
+poll_updateoption:اختیار تازہ کرو
+poll_addoption:اختیار شامل کرو
+poll_unlimited:لا محدود
+poll_day:ݙینہ
+poll_days:ݙیہاڑے
+poll_hour:گھنٹہ
+poll_hours:گھنٹے
+poll_month:مہیناں
+poll_year:سال
+poll_week:ہفتے
+tabs_register:کھاتہ سیٹنگز
+tabs_subscriptions:سبسکرپشنز
+tabs_bookmarkes:نشانیاں
+tabs_referrals:زیر حوالہ شئے
+tabs_buddy_list:دوستاں دی فہرست
+tabs_ignore_list:نظر انداز فہرست
+tabs_private_messaging:نجی پیغام رسانی
+single_msg_delete:تساں <b>{VAR: data[3]}</b> عنوان آلا پیغام <span class="ErrorText">مٹاوݨ</span> آلے ہو
+thread_delete:تساں <b>{VAR: data[3]}</b> عنوان آلا <span class="ErrorText">پورا موضوع</span> <span class="ErrorText">مٹاوݨ</span> آلے ہو
+delete_proceed:<span class="fb">کیا تساں اڳوں ودھݨا چاہندے ہو؟</span>
+delete_yes:جیا
+delete_no:کو
+error_invalidurl:غلط یوآرایل
+error_error:نقص
+usrinfo_profile:{VAR: u->alias} دا پروفائل
+usrinfo_show_all_posts:{VAR: u->alias} دے سارے پیغام ݙکھاؤ
+actions_update:ٻئے لوکاں تے نظر رکھیندے پئے ہن، بالکل تہاڈی طرحاں
+err_info:معلومات
+buddy_list_err_cantadd:تساں اپݨے آپ کوں اپݨی دوستاں دی فہرست وچ شامل نئیں کر سڳدے
+buddy_list_err_dup:اے صارف پہلے ای تہاڈی دوستاں دی فہرست وچ ہے
+buddy_list_err_nouser:او صارف کائنی لبھیا جنہکوں تساں اپݨی دوستاں دی فہرست وچ شامل کرݨ دی کوشش کیتی۔
+buddy_list_err_nouser_title:صارف شامل نئیں کر سڳے
+buddy_list_err_ignore:او صارف دوستاں دی فہرست وچ شامل نئیں کر سڳدے جیڑھے تہاکوں نظر انداز کریندے ہن۔
+buddy_list_update:اپݨی دوستاں دی فہرست ݙیکھدے پئے ہو
+core_err_invinp_title:غلط ان پٹ
+core_err_invinp_err:تساں ہک غلط لنک تے آئے ہو۔ مہربانی کر تے <a href="mailto:{GVAR: ADMIN_EMAIL}">ویب ماسٹر</a> کوں اطلاع ݙیو۔
+core_adm_login_msg:منتظمین <a href="{BASE}adm/admloginuser.php">اتھاں</a> لاگ ان تھی سڳدے ہن۔
+email_err_unabletoemail_title:غلطی: ای میل نئیں بھیج سڳے
+email_err_unabletoemail_msg:ای میل نظام منتظم نے بند کر ݙتا ہے۔
+email_error_unabletolocaddr:معذرت، نظام {VAR-HTML: _POST['tx_name']} کوں ای میل نئیں بھیج سڳیا کیوں جو اوندے ای میل پتہ دا تعین نئیں کر سڳیا۔
+email_error_body:متن لوڑیندا ہے
+email_error_subject:عنوان لوڑیندا ہے
+email_error_namerequired:ناں لوڑیندا ہے
+email_error_invaliduser:غلط صارف
+emailconf_err_invkey_title:خرابی
+emailconf_err_invkey_msg:غلط تصدیقی کلید۔ مہربانی کر تے اپݨی ای میل جانچو تاں جو یقینی بݨاؤ جو تساں URL درست درج کیتا ہے۔
+err_inc_criticaltitle:اہم غلطی
+err_inc_criticalmsg:ہک غلطی تھئی ہے۔ بدقسمتی نال، غلطی رپورٹنگ نظام وچ وی مسئلہ ہے۔
+finduser_update:صارف ڳولیندے پئے ہو
+help_index_update:<a href="{TEMPLATE: help_index_update_lnk}">مدد</a> پڑھدے پئے ہو
+iemail_thr_subject:{VAR: poster_login} ولوں {VAR: thr_subject} تے نواں جواب
+iemail_thr_bodyemail:نہ پڑھے ڳئے جواب ݙیکھݨ واسطے {VAR: goto_url['email']} تے ونڄو\n\nجے تساں ایں موضوع وچ جواباں بارے ودھ اطلاعاں گھݨݨ نئیں چاہندے، تاں مہربانی کر تے اتھاں ونڄو: {VAR: unsub_url['email']}
+iemail_frm_subject:فورم {VAR: frm_name} وچ نواں موضوع، جیندا ناں {VAR: thr_subject} ہے، {VAR: poster_login} ولوں
+iemail_frm_bodyemail:موضوع ݙیکھݨ واسطے اتھاں ونڄو: {VAR: goto_url['email']} ایں فورم وچ نویں موضوعاں بارے اطلاعاں گھݨݨ بند کرݨ واسطے، مہربانی کر تے اتھاں ونڄو: {VAR: unsub_url['email']}
+iemail_participate:بحث وچ حصہ گھݨݨ واسطے، اتھاں ونڄو:
+ignore_list_err_info_title:معلومات
+ignore_list_err_dup_msg:اے صارف پہلے ای تہاڈی نظر انداز فہرست وچ ہے
+ignore_list_err_nu_title:صارف کائنی لبھیا
+ignore_list_err_nu_msg:او صارف کائنی لبھیا جنہکوں تساں اپݨی نظر انداز فہرست وچ شامل کرݨ دی کوشش کیتی۔
+ignore_list_cantign_msg:تساں ایں صارف کوں نظر انداز نئیں کر سڳدے
+ignore_list_update:اپݨی نظر انداز فہرست ݙیکھدے پئے ہو
+index_update:<a href="{TEMPLATE: index_update_lnk}">فورم فہرست</a> ݙیکھدے پئے ہو
+list_referers_update:حوالے ݙیکھدے پئے ہو
+login_update:لاگ ان فارم
+msg_update:موضوع <a href="{TEMPLATE: msg_update_lnk}">{VAR: frm->subject}</a> ݙیکھدے پئے ہو
+pm_err_nopm_title:غلطی: نجی پیغام رسانی بند ہے
+pm_err_nopm_msg:تساں نجی پیغام رسانی نظام استعمال نئیں کر سڳدے۔ ایہنوں منتظم نے بند کر ݙتا ہے۔
+pm_update:نجی پیغام رسانی استعمال کریندے پئے ہو
+post_err_lockedthread_title:غلطی: بند موضوع
+post_err_lockedthread_msg:اے موضوع بند ہے۔ پوسٹ کرݨ دی ہݨ اجازت کائنی۔
+err_coppa_title:غلطی: تہاڈا کھاتہ ہالی تصدیق شدہ کائنی
+err_coppa_msg:ساکوں تہاڈے والدین تے/یا قانونی سرپرست توں تصدیق نئیں ملی، جیڑھی تہاکوں پیغام پوسٹ کرݨ دی اجازت ݙیندی۔ جے تہاڈا COPPA فارم گم تھی ڳیا ہے، تاں <a href="{TEMPLATE: err_coppa_msg_lnk}">اونکوں ول ݙیکھو</a>۔
+err_banned_acct_title:غلطی: تہاکوں پابند کر ݙتا ڳیا ہے۔
+err_banned_acct_msg:تہاڈا کھاتہ {IF: $ban_expiry}عارضی طور تے {TEMPLATE: ban_expiry_date} تائیں پابند ہے{ELSE}مستقل طور تے پابند ہے{ENDIF}، سائٹ تے رسائی توں، اصولاں دی خلاف ورزی دی وجہ توں۔
+post_err_edttimelimit_title:خرابی
+post_err_edttimelimit_msg:تساں ہݨ اے پیغام ترمیم نئیں کر سڳدے
+post_err_noannontopics_msg2:<legend>غلطی: ناکافی مراعات</legend>گمنام صارفاں کوں موضوع بݨاوݨ دی اجازت کائنی۔
+post_err_noannonposts_msg2:<legend>غلطی: ناکافی مراعات</legend>گمنام صارفاں کوں جواب ݙیوݨ دی اجازت کائنی۔
+post_err_floodtrig_title:غلطی: پوسٹ سیلاب شروع تھی ڳیا۔
+post_err_floodtrig_msg:مہربانی کر تے {PLURAL: tm|$1 سیکنڈ|$1 سیکنڈ} وچ ول کوشش کرو
+post_err_attach_size:فائل منسلکہ ٻہوں وݙی ہے ({VAR: MAX_F_SIZE} بائٹ دی اجازت شدہ حد توں ودھ)
+post_err_attach_ext:جیڑھی فائل تساں اپ لوڈ کرݨ دی کوشش کریندے پئے ہو او اجازت شدہ فائل قسماں نال میل نئیں کھاندی۔
+post_err_attach_filelimit:تساں اجازت توں ودھ فائلاں اپ لوڈ کرݨ دی کوشش کریندے پئے ہو۔
+post_err_passwd:غلط پاس ورڈ۔
+post_reply_update:{VAR: frm->name} وچ <a href="{TEMPLATE: msg_post_lnk}">{VAR: thr->subject}</a> کوں جواب ݙیندے پئے ہو
+post_topic_update:<a href="{TEMPLATE: post_topic_update_lnk}">{VAR: frm->name}</a> وچ نواں موضوع لکھدے پئے ہو
+post_error_generic:غلطی تھئی ہے
+postcheck_max_images_err:فی پیغام {GVAR: MAX_IMAGE_COUNT} توں ودھ تصویراں دی اجازت کائنی۔ مہربانی کر تے اپݨے پیغام وچ تصویراں دی تعداد گھٹ کرو۔
+postcheck_no_links_allowed:تساں لنک استعمال نئیں کر سڳدے جݙاں تک {PLURAL: posts_before_links|$1 پیغام|$1 پیغام} توں ودھ پوسٹ نہ کر گھنو۔
+postcheck_subj_needed:عنوان لوڑیندا ہے
+postcheck_no_such_user:ایں فورم وچ "{FUNC: char_fix(htmlspecialchars($v))}" ناں دا کوئی صارف کائنی۔
+postcheck_ignored:تساں "{FUNC: char_fix(htmlspecialchars($v))}" کوں نجی پیغام نئیں بھیج سڳدے، کیوں جو اے صارف تہاکوں نظر انداز کریندا ہے۔
+postcheck_no_recepient:پیغام نئیں بھیج سڳدے، وصول کنندہ موجود کائنی
+postcheck_invalid_email:مہربانی کر تے اپݨے دوست واسطے درست ای میل پتہ درج کرو۔
+postcheck_email_subject:تساں عنوان دے بغیر ای میل نئیں بھیج سڳدے۔
+postcheck_email_body:تساں پیغام دے متن دے بغیر ای میل نئیں بھیج سڳدے۔
+private_msg_notify_subj:پڑھݨ دی اطلاع واسطے: {VAR: m->subject}
+private_msg_notify_body:سلام،<br />{VAR: usr->login} نے تہاڈا نجی پیغام کھول گھدا ہے، جیندا عنوان "{VAR: m->subject}" ہے۔<br />اے ہک خودکار اطلاع ہے جیڑھی {TEMPLATE: private_msg_notify_body_date} کوں بݨائی ڳئی<br />
+referals_update:حوالے ݙیکھدے پئے ہو
+register_err_short_login:جیڑھا لاگ ان تساں چݨا ہے او ٻہوں مختصر ہے۔ لاگ ان ناں گھٹ توں گھٹ 2 حروف لمبے ہووݨے چاہیدن۔
+register_err_login_notallowed:ایں لاگ ان ناں دی اجازت کائنی۔
+register_err_loginunique:فورم لاگ ان ناں منفرد ہووݨے چاہیدن۔ ایں ناں دا صارف پہلے ای موجود ہے۔
+register_err_emailexists:اے ای میل پتہ پہلے ای ہک کھاتے نال جڑیا ہے۔ جے تساں اپݨا پاس ورڈ بھل ڳئے ہو تاں مہربانی کر تے پاس ورڈ یاد دہانی استعمال کرو۔
+register_err_shortpasswd:پاس ورڈ گھٹ توں گھٹ 6 حروف لمبے ہووݨے چاہیدن۔
+register_err_passwdnomatch:تہاڈے پاس ورڈ میل نئیں کھاندے، مہربانی کر تے ول کوشش کرو۔
+register_err_invalidemail:جیڑھا ای میل پتہ تساں ݙتا ہے او درست نئیں لڳدا۔
+register_err_needname:ایں رجسٹریشن کوں کامیابی نال مکمل کرݨ واسطے تہاکوں اپݨا ناں درج کرݨا ہوسی۔
+register_err_enterpasswd:تبدیلیاں مکمل کرݨ واسطے تہاکوں اپݨا موجودہ پاس ورڈ درج کرݨا ہوسی۔
+register_err_adminpasswd:تبدیلیاں مکمل کرݨ واسطے تہاکوں اپݨا <b>منتظم</b> پاس ورڈ درج کرݨا ہوسی۔
+register_err_notyouremail:کوئی ٻیا پہلے ای ایں ای میل پتہ نال رجسٹرڈ ہے۔
+register_err_avatartobig:جیڑھی فائل تساں اپ لوڈ کرݨ دی کوشش کریندے پئے ہو او ٻہوں وݙی ہے، {GVAR: CUSTOM_AVATAR_MAX_SIZE} بائٹ توں ودھ۔
+register_err_avatarnotallowed:جیڑھا اوتار تساں اپ لوڈ کرݨ دی کوشش کریندے پئے ہو اوندی اجازت کائنی۔ اجازت شدہ فائل قسماں جانچو۔
+register_conf_subject:رجسٹریشن تصدیق
+register_conf_msg:رجسٹریشن واسطے شکریہ،\nاپݨا کھاتہ فعال کرݨ واسطے مہربانی کر تے تلے URL تے ونڄو:\n\n{FULL_ROOT}?t=emailconf&conf_key={VAR: uent->conf_key}\n\nجیویں ای تہاڈا کھاتہ فعال تھیسی تساں فورم وچ لاگ ان تھی ویسو تے مرکزی صفحے تے بھیج ݙتے ویسو۔
+register_welcome_subject:فورم رجسٹریشن تصدیق
+register_welcome_msg:رجسٹریشن واسطے شکریہ،\nاتھاں فورم واسطے تہاڈی لاگ ان تفصیلاں ہن:\n\nفورم URL: {TEMPLATE: index_update_lnk}\nلاگ ان: {VAR: uent->login}\nپاس ورڈ: {VAR: _POST['reg_plaintext_passwd']}\n\nمہربانی کر تے نوٹ کرو جو پاس ورڈ وݙے چھوٹے حروف دے حساس ہوندے ہن!\nاپݨی سیٹنگز یا پروفائل تبدیل کرݨ واسطے، ایں صفحے تے ونڄو:\n{FULL_ROOT}?t=register
+register_err_cantreg_title:غلطی: رجسٹر نئیں کر سڳدے
+regsiter_err_cantreg_msg:صارف کھاتہ نئیں بݨا سڳے، مہربانی کر تے منتظم نال <a href="mailto:{VAR: ADMIN_EMAIL}">{VAR: ADMIN_EMAIL}</a> تے رابطہ کرو
+register_profile_update:اپݨا پروفائل ݙیکھدے پئے ہو
+register_register_update:رجسٹریشن صفحہ
+report_err_nosuchmsg_title:غلطی
+report_err_nosuchmsg_msg:ایہو جیہا کوئی پیغام کائنی
+reset_err_invalidkey_title:غلطی
+reset_err_invalidkey_msg:غلط پاس ورڈ ری سیٹ کلید۔ تھی سڳدا ہے جو تہاڈے ای میل کلائنٹ نے پہلے ای آپے او لنک کھول گھدا ہووے جیڑھا تہاکوں ای میل کیتا ڳیا ہئی۔
+reset_err_rstconf_title:معلومات
+reset_err_rstconf_msg:تہاکوں اگلے کجھ منٹاں وچ اپݨی ای میل وچ ہدایات مل ونجݨیاں چاہیدیاں ہن۔
+reset_newpass_title:پاس ورڈ ولدا ٹھیک کرو
+reset_newpass_msg:سلام، درخواست دے مطابق، تہاڈی لاگ ان معلومات تلے ہے:لاگ ان: {VAR: ui[1]}پاس ورڈ: {VAR: passwd}
+reset_login_notify:تہاڈا پاس ورڈ تہاکوں ای میل کر ݙتا ڳیا ہے۔ تہاکوں او اگلے کجھ منٹاں وچ مل ونجݨا چاہیدا ہے۔
+search_update:پیغام ڳولیندے پئے ہو
+selmsg_update:<a href="{TEMPLATE: selmsg_update_lnk}">اج دیاں پوسٹاں</a> ݙیکھدے پئے ہو
+showposts_update:ایندیاں پوسٹاں ݙیکھدے پئے ہو: <a href="{TEMPLATE: showposts_update_lnk}">{VAR: u_alias}</a>
+subscribed_update:اپݨیاں سبسکرپشنز ݙیکھدے پئے ہو
+bookmarked_update:اپݨی بک مارک فہرست ݙیکھدے پئے ہو
+thread_update:فورم <a href="{TEMPLATE: thread_update_lnk}">{VAR: frm->name}</a> ݙیکھدے پئے ہو
+tree_update:موضوع (درختی منظر) <a href="{TEMPLATE: tree_update_lnk}">{VAR: frm->subject}</a> ݙیکھدے پئے ہو
+userinfo_update:<a href="{TEMPLATE: userinfo_update_lnk}">{VAR: u->alias}</a> دا پروفائل ݙیکھدے پئے ہو
+ERR_login_msg2:<legend>غلطی: تساں لاگ ان نئیں ہو</legend>ایں صفحے تے رسائی واسطے تہاکوں ایں فورم دا رکن ہووݨا ہوسی۔
+ERR_disabled_ttl:بند سہولت
+ERR_disabled_msg:اے سہولت نظام منتظم نے بند کر ݙتی ہے۔
+ERR_access_ttl:غلطی: ناکافی اجازتاں
+ERR_access_msg:تہاڈے کول اے عمل کرݨ واسطے لوڑیندیاں اجازتاں کائنی۔
+ERR_registration_disabled_ttl:رجسٹریشن بند
+ERR_registration_disabled_msg:منتظم نے رجسٹریشن بند کر ݙتی ہے۔ مہربانی کر تے بعد وچ ول کوشش کرو۔
+ERR_emailconf_ttl:غلطی: تہاڈا کھاتہ ہالی تصدیق شدہ کائنی
+ERR_emailconf_msg:تساں ہالی اپݨا کھاتہ ای میل دے ذریعے تصدیق نئیں کیتا۔<br /><table border="0"><tr><td><ol><li>جے تہاکوں تصدیقی ای میل نئیں ملی، تاں <a href="{TEMPLATE: ERR_emailconf_msg_lnk}">اونکوں ول منگو</a>۔</li><li>جے {VAR: usr_d->email} تہاڈا درست ای میل پتہ کائنی، تاں <a href="{TEMPLATE: ERR_emailconf_msg_lnk2}">درست پتہ ݙسو</a>۔</li></ol></td></tr></table>
+ERR_user_ttl:غلطی: ایہو جیہا کوئی صارف کائنی
+ERR_user_msg:ایہو جیہا کوئی صارف کائنی
+ERR_systemerr_ttl:غلطی: نظام غلطی
+ERR_systemerr_msg:ہک نظام غلطی تھئی ہے۔ مہربانی کر تے ایندی رپورٹ <a href="mailto:{GVAR: ADMIN_EMAIL}">ویب ماسٹر</a> کوں ݙیو۔
+email_title:ای میل فارم
+finduser_title:صارف ڳولو
+help_title:مدد
+login_title:لاگ ان فارم
+poll_title:رائے شماری ترمیم کار
+register_title:رجسٹر فارم
+reset_title:پاس ورڈ ری سیٹ کرو
+rpasswd_title:پاس ورڈ بدلݨ دا فارم
+error_title:غلطی فارم
+index_title:فورم وچ خوش آمدید
+search_title:{VAR-HTML: srch} ڳولو
+remail_emailsent:ای میل بھیج ݙتی ڳئی
+remail_email:سلام،\n\n{GVAR: FORUM_TITLE} فورم تے "{VAR: data->subject}" بارے ہک دلچسپ موضوع ہے جیڑھا تساں پڑھݨ چاہ سڳدے ہو۔\nتساں موضوع اتھاں ݙیکھ سڳدے ہو:\n {FULL_ROOT}?t=rview&amp;th={VAR: data->id}&amp;rid={DEF: _uid}\n\nتہاڈا دوست،\n\n{VAR: usr->alias}
+poll_add_option:اختیار شامل کرو:
+post_opt_html_on:<b>HTML</b> <b>چالو</b> ہے
+post_opt_fud_on:<a href="{TEMPLATE: post_opt_fud_on_lnk}" target="_blank"><b>BBcode</b> <b>چالو</b> ہے</a>
+post_opt_images_on:<b>تصویراں</b> <b>چالو</b> ہن
+post_opt_smilies_on:<a href="{TEMPLATE: post_opt_smilies_on_lnk}" target="_blank"><b>مسکراہٹاں</b> <b>چالو</b> ہن</a>
+post_opt_html_off:<b>HTML</b> کوڈ <b>بند</b> ہے
+post_opt_fud_off:<b>BBcode</b> <b>بند</b> ہے
+post_opt_images_off:<b>تصویراں</b> <b>بند</b> ہن
+post_opt_smilies_off:<b>مسکراہٹاں</b> <b>بند</b> ہن
+post_opt:فورم اختیارات:
+register_change_passwd:پاس ورڈ بدلو
+register_change_login:لاگ ان بدلو
+approved_avatar_title:تہاڈا حسب ضرورت اوتار منظور کر گھدا ڳیا۔
+approved_avatar_msg:تہاڈا اوتار منتظم نے منظور کر گھدا۔ ہݨ او تہاڈے سارے پیغاماں تے تہاڈے اوتار دے طور تے نظر آوݨا چاہیدا ہے۔
+unapproved_avatar_title:تہاڈا حسب ضرورت اوتار رد کر ݙتا ڳیا۔
+unapproved_avatar_msg:منتظم نے تہاڈا اوتار منظور نئیں کیتا۔ سب توں عام وجوہات اے ہن جو تہاڈا اوتار ٻہوں وݙا ہئی یا نامناسب ہئی۔
+mvthread_request_move:منتقلی دی درخواست کرو
+move_request_reason:تساں موضوع کیوں منتقل کراوݨا چاہندے ہو؟
+mvthread_submit_req:درخواست جمع کراؤ
+thread_exchange:موضوع تبادلہ
+move_request_by:موضوع منتقلی دی درخواست کرݨ آلا:
+move_reason:موضوع منتقلی دی وجہ:
+thr_exch_accept:موضوع قبول کرو
+thr_exch_decline:موضوع رد کرو
+thr_exch_orig_forum:اصل فورم:
+thr_exch_dest_forum:منزل فورم:
+thr_exch_no_threads:منظوری دے منتظر کوئی موضوع کائنی۔
+thr_exch_decl_reason:موضوع <b>{VAR: data->subject}</b> کوں فورم <b>{VAR: data->f2_name}</b> وچ رد کرݨ دی وجہ
+thr_exch_submit:جمع کراؤ
+exch_decline_ttl:موضوع {VAR: data->subject} کوں فورم {VAR: data->f2_name} وچ منتقل کرݨ رد کر ݙتا ڳیا۔
+ppost_original_msg:پیغام جیڑھا تساں اڳوں بھیجدے یا جواب ݙیندے پئے ہو
+split_thread:موضوع ونڈو
+groupmgr_no_user:"{FUNC: char_fix(htmlspecialchars($gr_member))}" لاگ ان آلا کوئی صارف کائنی
+groupmgr_already_exists:صارف "{FUNC: char_fix(htmlspecialchars($gr_member))}" پہلے ای ایں گروپ وچ موجود ہے۔
+groupmgr_yes:ہاں
+groupmgr_no:نئیں
+groupmgr_action:عمل
+groupmgr_member:رکن
+groupmgr_cancel:منسوخ کرو
+groupmgr_add_member:رکن شامل کرو
+groupmgr_update_member:رکن تازہ کرو
+groupmgr_edit:ترمیم کرو
+groupmgr_delete:مٹاؤ
+group_mgr_anon:گمنام
+group_mgr_reged:سارے رجسٹرڈ صارف
+show_show:ݙکھاؤ:
+group_mgr:گروپ منتظم
+group_mgr_edit_btn:گروپ ترمیم کرو
+group_mgr_heading:گروپ ترمیم کار چݨو
+group_mgr_group:گروپ:
+permission_denied_title:اجازت رد!
+permission_denied_msg:تہاڈیاں صارف اجازتاں تہاکوں او عمل کرݨ دی اجازت نئیں ݙیندیاں جیڑھا تساں کرݨ دی کوشش کریندے پئے ہو۔
+p_READ:پڑھو
+p_POST:پوسٹ کرو
+p_REPLY:جواب ݙیو
+p_EDIT:ترمیم کرو
+p_DEL:مٹاؤ
+p_STICKY:چسپاں پیغام
+p_POLL:رائے شماری بݨاؤ
+p_FILE:فائلاں منسلک کرو
+p_VOTE:ووٹ ݙیو
+p_RATE:موضوعاں/ارکان کوں درجہ ݙیو
+p_SPLIT:موضوع ونڈو
+p_LOCK:موضوع بند کرو
+p_MOVE:موضوع منتقل کرو
+p_SML:مسکراہٹاں استعمال کرو
+p_IMG:تصویر ٹیگز استعمال کرو
+p_SEARCH:ڳول سڳدا ہے
+group_mgr_search:صارف ڳولو
+group_mgr_indicator:ہݨ ترمیم تھیندی پئی ہے: <b>{VAR: grp->name}</b>
+rate_worst:سب توں خراب
+rate_best:سب توں چنگا
+post_quote_msg:{VAR: msg->login} نے {TEMPLATE: make_report_date} کوں لکھیا
+post_quote:اقتباس:
+post_quote_selected:چݨے ڳئے متن دا اقتباس گھنو
+userinfo_referals:حوالہ ݙتے صارف:
+userinfo_referals_count:{VAR: referals} ارکان
+pm_no_space_title:کوئی جاء باقی کائنی!
+pm_no_space_msg:تہاڈے نجی پیغام فولڈر اجازت شدہ ذخیرہ سائز <b>{GVAR: MAX_PMSG_FLDR_SIZE} بائٹ</b> توں ودھ ڳئے ہن۔ انہاں وچ ہݨ <b>{VAR: fldr_size} بائٹ</b> دے پیغام ہن۔<br /><br /><span class="ErrorText">جاء خالی کرݨ واسطے کجھ پراݨے پیغام ہٹاؤ۔</span>
+pm_space_indct_msg:تہاڈے نجی پیغام فولڈر {VAR: percent_full}% بھرے ہن۔
+th_expr_never:کݙاہیں نئیں
+th_expr_one_hr:1 گھنٹہ
+th_expr_three_hr:3 گھنٹے
+th_expr_four_hr:4 گھنٹے
+th_expr_eight_hr:8 گھنٹے
+th_expr_sixteen_hr:16 گھنٹے
+th_expr_one_day:1 ݙینہہ
+th_expr_two_day:2 ݙینہہ
+th_expr_four_day:4 ݙینہہ
+th_expr_one_week:1 ہفتہ
+th_expr_two_week:2 ہفتے
+th_expr_one_month:1 مہینہ
+th_expr_two_month:2 مہینے
+th_expr_four_month:4 مہینے
+th_expr_one_year:1 سال
+thread_mod_delete:مٹاؤ
+action_ip:IP
+action_latest_post:آخری پیغام
+online_today_last_visit:آخری آمد
+online_today_update:انہاں صارفاں دی فہرست ݙیکھدے پئے ہو جیڑھے اج فورم تے ہن۔
+logedin_todays_visitors:اج دے آوݨ آلے
+logedin_latest_post:فورم تے آخری پیغام:
+register_show_avatar:اوتار ݙکھاؤ:
+register_show_avatar_desc:تہاکوں ٻئے صارفاں دے اوتار لکاوݨ ݙیندا ہے جݙاں تساں انہاں دے پیغام ݙیکھو۔
+drawmsg_view_rest_post:باقی پیغام ݙکھاؤ
+post_re:جواب:
+forumsel_goto_forum:فورم تے ونڄو:
+minimsg_thread_view:موضوع منظر
+split_th_post_by:پیغام ایندے ولوں:
+split_th_posted_on:پوسٹ کرݨ دی تاریخ:
+split_th_subject:عنوان:
+split_th_new_thread_title:نویں موضوع دا عنوان:
+split_th_forum:فورم:
+split_th_split_sel:چݨے ڳئے پیغام ونڈو
+split_th_split_unsel:نہ چݨے ڳئے پیغام ونڈو
+split_th_messages:پیغام
+split_th_select:چݨو
+report_report_post:پیغام رپورٹ کرو
+quicklogin_login:لاگ ان:
+quicklogin_password:پاس ورڈ:
+quicklogin_use_cookies:کوکیز استعمال کرو؟
+quicklogin_login_btn:لاگ ان
+quick_reply:فوری جواب
+quick_reply_post:فوری جواب پوسٹ کرو
+quick_reply_preview:فوری جواب دی جھلک ݙیکھو
+post_notification_desc:جݙاں کوئی ایں پیغام کوں جواب ݙیوے تاں میکوں اطلاع ݙیو۔
+post_all_ext_allowed:(لا محدود)
+maximize_category:زمرہ وݙا کرو
+maximize_message:پیغام وݙا کرو
+no_view_perm:تہاڈے کول اے موضوع ݙیکھݨ واسطے مناسب اجازتاں کائنی۔
+report_empty_report:تساں خالی رپورٹ نئیں بھیج سڳدے۔ مہربانی کر تے اپݨی رپورٹ دی وجہ درج کرو۔
+report_already_reported_title:پہلے ای رپورٹ کیتا ڳیا
+report_already_reported_msg:اے پیغام پہلے ای رپورٹ کیتا ڳیا ہئی تے رپورٹ ہݨ منتظم دی قطار وچ ہے۔
+register_err_toomanyimages:تساں اپݨے دستخط وچ اجازت شدہ {GVAR: FORUM_IMG_CNT_SIG} توں ودھ تصویراں استعمال کرݨ دی کوشش کریندے پئے ہو۔
+pmsg_next_msg:اگلا پیغام
+pmsg_prev_msg:پچھلا پیغام
+post_proc_reveal_spoiler:سپوئلر چالو/بند کرو
+register_jabber:Jabber ہینڈل:
+register_skype:Skype ہینڈل:
+register_twitter:Twitter ہینڈل:
+register_google:Google Chat/IM ہینڈل:
+im_jabber:Jabber:
+im_google:Google Talk:
+im_skype:Skype:
+im_twitter:Twitter:
+forum_contact:رابطہ
+forum_home:مرکزی صفحہ
+post_cur_attached:ہݨ منسلک: {VAR: i} {PLURAL: i|فائل|فائلاں}
+ignored_anon_post:{GVAR: ANON_NICK} کوں نظر انداز کیتا ڳیا
+ignored_user_post:<a href="{TEMPLATE: ignored_user_post_lnk}">{VAR: obj->login}</a> دا پیغام نظر انداز کیتا ڳیا
+smladd_close_window:کھڑکی بند کرو
+post_list_smilies:ساریاں مسکراہٹاں دی فہرست
+p_VISIBLE:نظر آوݨ آلا
+reported_in_thread:وچ:
+help_back_to_top:اتے واپس ونڄو
+help_return_to_index:مدد اشاریہ تے واپس ونڄو
+imsg_err_message_title:غلط پیغام
+imsg_err_message_msg:جیڑھا پیغام تساں ݙیکھݨ دی کوشش کریندے پئے ہو او موجود کائنی۔
+poll_edit:ترمیم کرو
+register_err_not_valid_img:مخصوص URL وچ درست تصویر کائنی۔
+pmsg_recepient:وصول کنندہ
+register_err_taken_alias:جیڑھا عرفی ناں تساں استعمال کرݨ دی کوشش کریندے پئے ہو او پہلے ای ٻیا فورم رکن استعمال کریندا ہے۔ مہربانی کر تے ٻیا چݨو۔
+register_alias:عرفی ناں:
+register_alias_desc:جے تساں فورم وچ اپݨے لاگ ان توں وکھرا عرفی ناں ݙکھاوݨا چاہندے ہو، تاں او اتھاں درج کرو۔
+register_allow_pm_msg:نجی پیغاماں دی اجازت ݙیو:
+register_allow_pm_msg_desc:ٻئے صارفاں کوں ایں فورم وچ تہاکوں نجی پیغام بھیجݨ دی اجازت ݙیو۔
+postcheck_pm_disabled:تساں "{VAR-HTML: v}" کوں نجی پیغام نئیں بھیج سڳدے، کیوں جو اے بندہ نجی پیغام قبول نئیں کریندا۔
+polllist_vote:ووٹ ݙیو
+polllist_view_results:نتائج ݙیکھو
+polllist_name:رائے شماری ناں
+polllist_date:بݨاوݨ دی تاریخ
+polllist_owner:بݨاوݨ آلا
+polllist_votes:کل ووٹ
+polllist_action:عمل
+polllist_update:<a href="{TEMPLATE: polllist_update_lnk}">دستیاب رائے شماریاں دا جائزہ گھندے پئے ہو</a>
+userinfo_polls:رائے شماریاں:
+show_pollist:رائے شماریاں
+search_and:تے
+search_or:یا
+search_desc_order:سب توں نواں پہلے
+search_asc_order:سب توں پراݨا پہلے
+search_relevance_order:مطابقت
+search_logic:تلاش منطق:
+search_sorting:ایں مطابق ترتیب ݙیو:
+search_attach:منسلکات:
+search_attach_all:نال یا بغیر
+search_attach_with:منسلکات نال
+post_proceed:اڳوں ودھو
+post_moderated_forum:تساں نظم و ضبط آلے فورم وچ پیغام پوسٹ کیتا ہے۔ تہاڈا پیغام ٻئیاں کوں نظر نئیں آؤسی جݙاں تک منتظم منظور نہ کرے۔
+post_moderated_forum_ttl:نظم و ضبط فورم اطلاع
+buddy_list_bday:اج {VAR: r[2]} {VAR: age} سال دا تھی ڳیا
+email_warning_msg:جے تساں اپݨا موجودہ ای میل پتہ بدلو، تاں تہاڈا کھاتہ اوں ویلے تائیں غیر تصدیق شدہ نشان لایا ویسی جݙاں تک تساں نواں پتہ تصدیق نہ کر گھنو۔
+register_show_im:IM اشارے ݙکھاؤ:
+register_show_im_desc:مصنف دے پیغاماں دے نال اوندے IM اشارے ݙکھاوݨے ہن یا نئیں۔
+unread_message:نہ پڑھیا پیغام
+read_message:پڑھیا پیغام
+threadt_more:&lt;ودھ&gt;
+threadt_disabled_ttl:موضوع فہرست دا درختی منظر بند کر ݙتا ڳیا ہے۔
+threadt_disabled_desc:منتظم نے موضوع فہرست دا درختی منظر بند کر ݙتا ہے۔ مہربانی کر تے ایندی بجائے سادہ منظر استعمال کرو۔
+threadt_update:فورم ݙیکھدے پئے ہو (درختی منظر) <a href="{TEMPLATE: threadt_update_lnk}">{VAR: frm->name}</a>
+mmod_delete_cofirm_ttl:موضوع/پیغام مٹاوݨ دی تصدیق کرو
+spell_alts:کوئی متبادل کائنی
+insert_uploaded_image:اپ لوڈ کیتی تصویر پیغام متن وچ داخل کرو
+finduser_help:تلاش انجن آپے تہاڈی استفسار وچ * نقاب شامل کر ݙیسی، <b>تلاش وݙے چھوٹے حروف دی حساس ہے</b>۔
+back_to_top:اتے واپس ونڄو
+pm_err_disabled_title:نجی پیغام رسانی بند
+pm_err_disabled_msg:تساں نجی پیغام نئیں بھیج سڳدے جݙاں تک اپݨے پروفائل وچ 'نجی پیغاماں دی اجازت ݙیو' آپشن فعال نہ کرو۔
+err_mod_acc_ttl:غیر تصدیق شدہ کھاتہ
+err_mod_acc_msg:منتظم نے فعال کرݨ توں پہلے سارے کھاتیاں دا دستی طور تے جائزہ گھݨݨ چݨا ہے۔ جݙاں تک تہاڈا کھاتہ منظور نہ تھیوے، تساں لاگ ان نئیں تھی سڳدے۔
+accounts_pending_approval:منظوری دے منتظر کھاتے
+saved:محفوظ تھی ڳیا
+register_err_time_limit:فی {GVAR: REG_TIME_LIMIT} سیکنڈ ہک رجسٹریشن دی حد پوری تھی ڳئی ہے۔ مہربانی کر تے {PLURAL: tm|$1 سیکنڈ|$1 سیکنڈ} انتظار کرو تے ول کوشش کرو۔
+register_err_avatardimtobig:<b>({VAR: img_info[0]}x{VAR: img_info[1]})</b> دے اوتار ابعاد اجازت شدہ ابعاد <b>{GVAR: CUSTOM_AVATAR_MAX_DIM}x{GVAR: CUSTOM_AVATAR_MAX_DIM}</b> توں ودھ ہن۔
+buddy_offline:{VAR: r[2]} ہݨ آف لائن ہے
+buddy_online:{VAR: r[2]} ہݨ آن لائن ہے
+sml_no_smilies:کوئی مسکراہٹ دستیاب کائنی۔
+login_unapproved_account_ttl:غیر منظور شدہ کھاتہ
+login_unapproved_account_msg:فورم دے منتظم نے فعال کرݨ توں پہلے ہر نویں کھاتے دی دستی طور تے تصدیق کرݨ چݨا ہے۔ تہاڈا کھاتہ ہالی تصدیق شدہ کائنی۔
+remove_from_buddy_list:دوستاں دی فہرست توں ہٹاؤ
+iemail_msg_author:<b>مصنف:</b> {VAR: obj->alias}
+iemail_msg_subject:<b>عنوان:</b> {VAR: obj->subject}
+iemail_msg_date:<b>تاریخ:</b> {TEMPLATE: dmsg_post_date}
+iemail_msg_reply:جواب ݙیو
+iemail_msg_quote:اقتباس
+iemail_msg_view:موضوع/پیغام ݙیکھو
+threadt_sticky:چسپاں
+threadt_announce:اعلان
+reported_no_messages:کوئی رپورٹ کیتا پیغام کائنی۔
+poll_no_polls:کوئی قابل رسائی رائے شماری کائنی۔
+no_unread_messages:تہاڈی استفسار نال میل کھاندا کوئی نہ پڑھیا پیغام کائنی۔
+thread_mark_all_read:سارے نہ پڑھے ڳئے فورم پیغام پڑھے ہوئے نشان لاؤ
+thread_mark_all_read_desc:ایں فورم دے سارے نہ پڑھے ڳئے پیغام پڑھے ہوئے نشان لائے ویسن
+private_no_messages:ایں فولڈر وچ کوئی پیغام کائنی۔
+register_email_change_subject:ای میل تبدیلی دی تصدیق
+register_email_change_msg:مہربانی کر تے اپݨا نواں ای میل کھاتہ "{VAR: uent->email}" تصدیق کرو جیڑھا تہاڈے پراݨے ای میل کھاتے "{VAR: old_email}" دی جاء گھندا ہے، تلے URL تے ونڄ تے:\n{FULL_ROOT}?t=emailconf&conf_key={VAR: conf_key}\n\nجیویں ای تساں اپݨا نواں ای میل پتہ تصدیق کرو، تہاڈا فورم کھاتہ ول فعال تھی ویسی۔
+iemail_thread_unsub:ایں موضوع توں ان سبسکرائب کرو
+iemail_forum_unsub:ایں فورم توں ان سبسکرائب کرو
+primary_group_prefix:فورم واسطے بنیادی گروپ:
+group_resources:اے گروپ تلے ݙتے ڳئے فورماں دیاں اجازتاں سنبھالیندا ہے
+register_admin_newuser_title:ہک نواں صارف رجسٹر تھیا ہے تے اوندا کھاتہ تصدیق دا منتظر ہے
+register_admin_newuser_msg:ہک نواں صارف ({VAR: uent->login}) ہݨے رجسٹر تھیا ہے، تے کیوں جو کھاتہ تصدیق فعال ہے، اوندا کھاتہ منظوری دا منتظر ہے۔
+post_mod_msg_notify_title:فورم "{VAR: frm->name}" وچ نواں پیغام منظوری دا منتظر ہے
+post_mod_msg_notify_msg:"{VAR: msg_post->subject}" عنوان آلا ہک نواں پیغام ہݨے اوں فورم وچ پوسٹ کیتا ڳیا ہے جیندے تساں منتظم ہو۔ ایں پیغام دا جائزہ گھݨݨ واسطے اتھاں ونڄو: {FULL_ROOT}?t=modque#{VAR: msg_post->id}\n\nاے ہک خودکار عمل ہے۔ ایں پیغام کوں جواب نہ ݙیو۔
+thread_printable_pdf:چھپݨ جوڳ PDF بݨاؤ
+thread_syndicate:اے فورم سنڈیکیٹ کرو (XML)
+reg_conf_title:رجسٹریشن تصدیق
+reg_conf_email:<b>ای میل تصدیق</b><br />تہاکوں ہک ای میل بھیجی ڳئی ہے جیندے وچ ہک خاص URL ہے جیندے تے تساں اپݨا کھاتہ فعال کرݨ واسطے ونڄݨا ہوسی۔
+reg_conf_account:<b>کھاتہ تصدیق</b><br />تہاڈا کھاتہ فعال تھیوݨ توں پہلے ایہنوں منتظم دی منظوری چاہیدی ہے۔
+forum_banned_user:تہاڈے پچھلے کماں دی وجہ توں تہاکوں ایں فورم توں مستقل طور تے پابند کر ݙتا ڳیا ہے۔ الوداع۔
+mnav_description:پیغام نیویگیٹر
+mnav_date_limit:تاریخ حد:
+mnav_forum_limit:صرف ایندے وچ ڳولو:
+mnav_all_forums:سارے فورماں وچ ڳولو
+mnav_submit:تلاش شروع کرو
+mnav_no_range:تہاکوں درست تاریخ حد درج کرݨی ہوسی۔ اے قیمت اعشاریہ رکھ سڳدی ہے، (0.12) پر اے 0 توں وݙی ہووݨی چاہیدی ہے۔
+mnav_invalid_unit:تہاکوں درست ویلا اکائی ݙسݨی ہوسی۔
+mnav_invalid_date:جیڑھی تاریخ حد تساں ݙسی ہے او منتظم دی اجازت شدہ حد توں وݙی ہے۔ نکی حد آزماؤ۔
+mnav_no_results:استفسار نال میل کھاندا کوئی پیغام کائنی۔
+mnav_posted_by:پوسٹ کرݨ آلا:
+mnav_more:ودھ »»
+mnav_minute:منٹ
+mnav_hour:گھنٹے
+mnav_day:ݙینہہ
+mnav_week:ہفتے
+mnav_month:مہینے
+mnav_title:پیغام نیویگیٹر
+mnav_update:<a href="{TEMPLATE: mnav_update_lnk}">پیغام نیویگیٹر</a> استعمال کر تے پیغام ݙیکھدے پئے ہو
+pm_notify_subject:[{GVAR: FORUM_TITLE}] نویں نجی پیغام دی اطلاع
+pm_notify_body_email:تہاکوں "{VAR: from}" توں "{VAR: subject}" عنوان آلا ہک نواں نجی پیغام ملیا ہے، فورم "{GVAR: FORUM_TITLE}" وچ۔\nپیغام ݙیکھݨ واسطے، اتھاں کلک کرو: {FULL_ROOT}?t=pmsg_view&id={VAR: pid}\nآئندہ اطلاعاں بند کرݨ واسطے، اپݨے پروفائل وچ "نجی پیغام اطلاع" بند کرو۔
+register_pm_notification:نجی پیغام اطلاع:
+register_pm_notification_desc:جے فعال ہے، تاں جݙاں تہاکوں نجی پیغام بھیجا ونڄے تساں اطلاع پاؤسو۔
+findu_admin_opts_header:منتظم اختیارات
+findu_unban:پابندی ہٹاؤ
+findu_ban:پابندی لاؤ
+findu_edit:ترمیم کرو
+findu_delete:مٹاؤ
+dmsg_reply_to:ایندے جواب وچ ہے
+dmsg_reply_num:پیغام #{VAR: obj->reply_to}
+merge_topics:موضوع ضم کرو
+merge_topics_cp:موضوع ضم کنٹرول پینل
+merge_topics_tpl:ضم کرݨ واسطے موضوع چݨو <span class="SmallText">(تہاکوں ہک توں ودھ موضوع چݨݨے ہوسن)</span>
+merge_merge:چݨے ڳئے موضوع ضم کرو
+merge_next:اگلے موضوع
+merge_prev:پچھلے موضوع
+merge_another:<a href="{TEMPLATE: merge_another_lnk}">آخری ضم کیتے موضوع</a> تے ونڄو یا ٻیا ضم کرو:
+split_cp:موضوع ونڈ کنٹرول پینل
+groups_perms_header:اجازتاں <span class="small">(قسم ݙیکھݨ واسطے اجازت اتے ماؤس گھماؤ)</span>
+register_err_sig_too_long:تہاڈا دستخط زیادہ توں زیادہ اجازت شدہ لمبائی {GVAR: FORUM_SIG_ML} حروف توں ودھ ہے۔
+register_sig_limit:{GVAR: FORUM_SIG_ML} حروف <a href="javascript: alert('Your Signature is '+document.forms['fud_register'].reg_sig.value.length+' characters long.')">جانچو</a>
+adm_account_accepted:تہاڈا کھاتہ '{VAR: login}' منتظم نے منظور کر گھدا ہے تے ہݨ فعال ہے۔ تساں ہݨ '{GVAR: FORUM_TITLE}' فورم تے تصدیق شدہ، رجسٹرڈ صارف دے طور تے رسائی حاصل کر سڳدے ہو۔
+adm_account_accepted_s:تہاڈی '{GVAR: FORUM_TITLE}' واسطے کھاتہ درخواست قبول کر گھدی ڳئی۔
+adm_account_rejected:تہاڈا کھاتہ '{VAR: login}' منتظم نے رد کر ݙتا۔ جے تساں ایں فیصلے دی وجہ ڄاݨݨا چاہندے ہو، تاں منتظم نال '{GVAR: ADMIN_EMAIL}' تے رابطہ کرو۔
+adm_account_rejected_s:تہاڈی '{GVAR: FORUM_TITLE}' واسطے کھاتہ درخواست رد کر ݙتی ڳئی۔
+thread_on:تے
+userinfo_buddy:دوست:
+register_email_addr:ای میل پتہ:
+reset_suffix:جے تہاکوں اے پیغام غلطی نال ملیا ہے، تاں ایہنوں نظر انداز کرو۔ جے تہاکوں ایں ای میل دیاں کئی کاپیاں ملدیاں ہن، جنہاں دی تساں درخواست نئیں کیتی، تاں مہربانی کر تے فورم منتظم نال {GVAR: ADMIN_EMAIL} تے رابطہ کرو\n\nاے درخواست ایتھوں شروع کیتی ڳئی ہئی: {VAR: _SERVER['REMOTE_ADDR']}۔
+usrinfo_last_visit:آخری آمد:
+mnav_newer:ایں توں نواں
+mnav_older:ایں توں پراݨا
+ip_search_by_ip:IP دے ذریعے صارف ڳولو
+ip_search_syntax:معاون نحو: 1.2.3.4، 1.2.3، 1.2، 1
+ip_search:ڳولو
+ip_analyze_usage:IP استعمال دا تجزیہ کرو
+ip_analyze_usage_descr:مہربانی کر تے صارف دا عین لاگ ان ݙسو۔
+ip_users_using:'{VAR: ip}' IP پتہ استعمال کرݨ آلے صارف
+ip_all_ips:'{VAR: user}' ولوں استعمال کیتے سارے IP
+ip_title:IP براؤزر
+userinfo_real_name:اصل ناں:
+register_err_alias_notallowed:ایں عرفی ناں دی اجازت کائنی
+post_err_mod_forum_edit_ttl:غلطی
+post_err_mod_forum_edit_msg:تساں نظم و ضبط آلے فورم وچ پیغام ترمیم نئیں کر سڳدے۔
+dmsg_num:پیغام #{VAR: obj->id}
+postcheck_session_invalid:تہاڈا سیشن ختم تھی ڳیا ہے۔ مہربانی کر تے فارم ول جمع کراؤ۔ تکلیف واسطے معذرت۔
+delete_message_extra_desc:<b>اختیاری</b><br />پیغام مٹاوݨ دی وجہ ݙسو، جیڑھی مصنف کوں بھیجی ویسی۔
+delete_message_extra_body:ہٹائے ڳئے پیغام دا متن شامل کرو جیڑھا مصنف کوں بھیجا ویسی۔
+delete_msg_removed_ttl:تہاڈا پیغام انتظامی عملے نے ہٹا ݙتا۔
+delete_msg_pm_body:اصل پیغام
+delete_msg_pm_subject:عنوان: {VAR: data[15]}
+ip_no_whois:<b>{VAR: ip}</b> واسطے WHOIS معلومات دستیاب کائنی۔
+ip_whois_title:ISP معلومات
+register_theme:تھیم:
+pmsg_trash:ردی خالی کرو
+uc_new_pm:نویں نجی پیغام
+uc_new_topic:نواں موضوع
+uc_new_cat_forum:نویں پیغاماں آلے سبسکرائب کیتے فورم
+uc_cat_forum:زمرہ » فورم
+uc_sub_topics:نویں پیغاماں آلے سبسکرائب کیتے موضوع
+uc_page_title:ذاتی کنٹرول پینل ݙیکھدے پئے ہو۔
+search_options:تلاش اختیارات
+search_user_filter:صارف دے ذریعے چھݨو:
+register_none:میکوں اطلاع نہ ݙیو
+findu_no_conf:غیر تصدیق شدہ صارف
+findu_banned:پابند صارف
+register_max_sig_len:زیادہ توں زیادہ لمبائی:
+register_turing:تصدیق:
+register_err_turing:تصدیق ناکام تھی ڳئی۔ مہربانی کر تے ول کوشش کرو۔
+modque_cat:زمرہ
+modque_forum:فورم
+idx_compact_forum_row:دستیاب فورم:
+mmd_del_title:موضوع مٹاؤ
+mmd_mov_title:موضوع منتقل کرو
+mmd_move_threads_to:منزل فورم:
+mmd_abort_move:منسوخ کرو
+mmd_move:موضوع منتقل کرو
+pmsg_pdf_btn:PDF محفوظہ بݨاؤ
+search_results_hdr:{VAR: total} تلاش نتیجے لبھے
+thread_del_all:چݨے ڳئے مٹاؤ
+thread_mov_all:چݨے ڳئے منتقل کرو
+thread_merge_all:چݨے ڳئے ضم کرو
+thread_loc_all:چݨے ڳئے بند/کھولو
+dmsg_ip:IP:
+err_blockedaccnt_title:غلطی: تہاڈا کھاتہ چھݨ ݙتا ڳیا ہے۔
+err_blockedaccnt_msg:تہاڈا کھاتہ نصب شدہ صارف فلٹراں وچوں ہک دی وجہ توں فورم تے رسائی توں روک ݙتا ڳیا ہے۔
+merge_th_page_list:موضوع صفحہ چݨاؤ
+most_users_online:سب توں ودھ صارف جیڑھے کݙاہیں آن لائن ہن <b>{VAR: st_obj->most_online}</b> ہن <b>{TEMPLATE: most_online_time}</b> تے
+sub_unsub_all_forums:سارے فورماں توں ان سبسکرائب کرو
+sub_unsub_all_topics:سارے موضوعاں توں ان سبسکرائب کرو
+unbookmark_all_topics:سارے بک مارکس ہٹاؤ
+tabs_own_posts:اپݨیاں پوسٹاں ݙکھاؤ
+sml_emoticon:مسکراہٹ
+sml_code:کوڈ
+mnav_sub_only:صرف سبسکرائب کیتے فورماں وچ ڳولو
+register_topics_per_page:فی صفحہ موضوع:
+login_min_time:اے فورم ہر {VAR: MIN_TIME_BETWEEN_LOGIN} سیکنڈ وچ ہک لاگ ان کوشش دی اجازت ݙیندا ہے، مہربانی کر تے اپݨی اگلی کوشش توں پہلے {FUNC: ($usr_d->last_login + $MIN_TIME_BETWEEN_LOGIN - __request_timestamp__)} سیکنڈ انتظار کرو۔
+post_not_logged_in:تساں ہݨ لاگ ان نئیں ہو، پیغام گمنام طور تے پوسٹ تھیسی۔
+post_common_bold:موٹا
+post_common_italics:ترچھا
+post_common_underline:تھلے لکیر
+post_common_align_left:کھٻے صف بندی
+post_common_align_center:مرکز صف بندی
+post_common_align_right:سڄے صف بندی
+post_common_link:لنک شامل کرو
+post_common_link_popup:لنک جاء:
+post_common_email:ای میل پتہ شامل کرو
+post_common_email_popup:ای میل پتہ:
+post_common_image:تصویر شامل کرو
+post_common_image_popup:تصویر URL:
+post_common_nlist:نمبر آلی فہرست شامل کرو
+post_common_blist:نقطے آلی فہرست شامل کرو
+post_common_quote:اقتباس شامل کرو
+post_common_code:کوڈ شامل کرو
+rating_delete:مٹاؤ
+post_always_on_top:موضوع کوں موضوع فہرست دے اتے ہمیشہ نظر آوݨ ݙیو
+topic_rating:{VAR: frm->rating} {PLURAL: frm->n_rating|$1 ووٹ|$1 ووٹ} توں
+topic_list_rating:{VAR: r[17]} {PLURAL: r[21]|$1 ووٹ|$1 ووٹ} توں
+tabs_notifications:اطلاعاں
+finduser_flag:پرچم
+post_descr:موضوع تفصیل:
+pmsg_on:تے
+pmsg_download_dump:پیغام ڈمپ ڈاؤن لوڈ کرو
+move_messages:پیغام منتقل کرو
+move_msg_btn:چݨے ڳئے پیغام منتقل کرو
+move_msg_th_expl:منزل موضوع دی ID ݙسو (ٻئے فورماں وچ تھی سڳدا ہے)
+captcha_img_alt:کیپچا تصدیق: تہاکوں ایں تصویر وچ متن سڄاݨݨا ہوسی۔
+captcha_img_help:تصویر وچ صفر یا ہک کائنی۔
+powered-by:طاقت ݙتی: FUDforum {GVAR: FORUM_VERSION}۔
+copyright:کاپی رائٹ &copy;2001-2026 <a href="http://fudforum.org/">FUDforum Bulletin Board Software</a>
+code_title:کوڈ:
+code_select_all:سارے چݨو
+code_show_hide:ݙکھاؤ/لکاؤ
+social_sites:سماجی رابطہ سائٹس:
+postcheck_min_len_err:تہاڈا پیغام ٻہوں مختصر ہے۔ گھٹ توں گھٹ لمبائی {PLURAL: post_min_len|$1 حرف|$1 حروف} ہے۔
+postcheck_dup_err:مہربانی کر تے نقل موضوع نہ بݨاؤ۔
+btn_new_topic:نواں موضوع
+btn_new_pm:نواں نجی پیغام
+btn_post_reply:جواب پوسٹ کرو
+btn_tree_view:درختی منظر
+btn_flat_view:سادہ منظر
+btn_about:پروفائل
+btn_small_pm:نجی پیغام
+btn_delete:مٹاؤ
+btn_edit:ترمیم کرو
+btn_reply:جواب ݙیو
+btn_forward:اڳوں بھیجو
+btn_quote:اقتباس
+btn_email:ای میل
+btn_show_posts:پوسٹاں
+btn_homepage:www
+feed_no_data:کوئی میل کھاندا ڈیٹا کائنی لبھیا۔
+feed_rdf:RDF فیڈ
+feed_rss:RSS2 فیڈ
+feed_atom:ATOM فیڈ
+ip_whois_connect_err:WHOIS سرور ({VAR: whois_server}) نال رابطہ نئیں کر سڳے: {VAR: errstr}
+custom_filed_required:اے خانہ لوڑیندا ہے۔
+pages:صفحے
+page_list_heading:دستیاب صفحے
+page_list_total:{PLURAL: i|$1 صفحہ|$1 صفحے} درج ہن۔
+page_update:صفحہ ݙیکھدے پئے ہو
+pm_export_header:{VAR: usr->alias} واسطے نجی پیغام
+pm_export_footer:برآمد کیتا ڳیا:
+karma:کرما
+karma_track:صارف واسطے ساکھ سنبھالو:
+karma_delete:مٹاؤ
+rate_author:مصنف کوں درجہ ݙیو:
+blog_update:فورم بلاگ پڑھدے پئے ہو
+blog:بلاگ
+blog_new_members:نویں ارکان
+blog_new_posts:حالیہ پوسٹ
+blog_rated_posts:سب توں چنگی درجہ بندی
+blog_viewed_posts:سب توں ودھ ݙٹھا ڳیا
+blog_comments:{PLURAL: topic->replies|$1 تبصرہ|$1 تبصرے}
