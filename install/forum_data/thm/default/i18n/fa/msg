@@ -502,7 +502,7 @@ ruser_change_user:تغییر نام کاربری انجمن‌تان
 ruser_cur_login:نام کاربری فعلی:
 ruser_new_login:نام کاربری تازه:
 ruser_cur_pass:رمز عبور فعلی:
-login_passwd:رمز عبور:
+login_passwd:گذرواژه:
 reset_email:ایمیل:
 reset_reset_button:بازنشانی گذرواژه
 rate_this_thread:رتبه
@@ -857,7 +857,7 @@ split_th_messages:پست‌ها
 split_th_select:انتخاب
 report_report_post:گزارش پست
 quicklogin_login:نام کاربری:
-quicklogin_password:رمز عبور:
+quicklogin_password:گذرواژه:
 quicklogin_use_cookies:استفاده از کوکی‌ها؟
 quicklogin_login_btn:ورود
 quick_reply:پاسخ سریع
@@ -981,7 +981,7 @@ register_admin_newuser_title:یک کاربر تازه ثبت‌نام کرده �
 register_admin_newuser_msg:یک کاربر تازه ({VAR: uent->login}) اخیرا ثبت‌نام کرده است، اما ازآنجاییکه 'نیاز به تأیید حساب‌کاربری' فعال است، حساب‌کاربری او تا زمانیکه توسط شما یا ادمین دیگری تأیید نشود، فعال نخواهد شد. برای بررسی حساب‌کاربری لطفاً به اینجا بروید: {BASE}adm/admuserapr.php\n\nاین یک پیام خودکار است. به این پیام پاسخ ندهید.\nاگر می‌خواهید آگاه‌سازی برای ثبت‌نام‌ کاربران تازه از طریق ایمیل را غیرفعال کنید، می‌توانید به صفحه کنترل ادمین بروید و در بخش تنظیمات سراسری انجمن گزینهٔ "New Account Notification" را به "No" تغییر دهید.
 post_mod_msg_notify_title:یک پست‌ تازه در انجمن "{VAR: frm->name}" در انتظار‌ تأیید است
 post_mod_msg_notify_msg:یک پست تازه با موضوع "{VAR: msg_post->subject}" در انجمنی که شما مدیریت می‌کنید ارسال شده است. برای بررسی این پست به اینجا بروید: {FULL_ROOT}?t=modque#{VAR: msg_post->id}\n\nاین یک پیام خودکار است. به این پیام پاسخ ندهید.
-thread_printable_pdf:ایجاد پی‌دی‌اف قابل‌چاپ
+thread_printable_pdf:ساخت پی‌دی‌اف چاپ‌پذیر
 thread_syndicate:هم‌نشری این انجمن (XML)
 reg_conf_title:تایید ثبت‌نام
 reg_conf_email:<b>تایید ایمیل</b><br />یک ایمیل حاوی آدرس فعالسازی حساب‌کاربری‌تان برای شما ارسال شد. اگر این ایمیل را در ظرف چنددقیقه‌ دریافت نکردید، وارد حساب‌کاربری‌تان شوید و از درستی ایمیلی که تعیین کرده‌اید اطمینان حاصل کنید. وقتی حساب‌تان فعال بشود، شما به همه ویژگی‌های مخصوص کاربران تاییدشدهٔ انجمن دسترسی خواهید داشت.

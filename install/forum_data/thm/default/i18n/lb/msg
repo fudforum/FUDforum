@@ -140,6 +140,7 @@ user_offline:{VAR: obj->login} ass elo offline
 user_online:{VAR: obj->login} ass elo online
 usrinfo_last_post:Leschte Message:
 view_results:Resultater weisen
+views:Opriff
 vote:{PLURAL: frm->n_rating|$1 Stëmm|$1 Stëmmen}
 vote_button:Ofstëmmen
 vote_for_thread:Ofstëmmen
