@@ -430,7 +430,7 @@ forum_rules_13:<p>Ang lahat ng mga tagagamit na nasa ilalim ng gulang na 13 ay d
 coppa_conf:Pagtitiyak ng COPPA
 coppa_before:Bago ang {TEMPLATE: coppa_date}
 coppa_after:Pagkalipas ng {TEMPLATE: coppa_date}
-coppa_link:Pindutin ang kawing na umaakma sa petsa mo ng kaarawan
+coppa_link:Pindutin ang link na umaakma sa petsa mo ng kaarawan
 coppa:<p>Iang magulang o tagapag-alaga ang dapat na magpadala ng liham o mag-fax ng isang nilagdang pormularyo ng pahintulot sa tagapangasiwa ng pormularyong ito bago mabuo ng isang tagagamit na mababa ang edad kaysa 13 ang pagpapatala.</p><p>Para sa karagdagang kabatiran makipag-ugnayan <a href="mailto:{GVAR: ADMIN_EMAIL}">{GVAR: ADMIN_EMAIL}</a></p>
 prereg_info:Panuntunan ng Poro
 prereg_agree:Sumang-ayon
@@ -591,7 +591,7 @@ buddy_list_err_nouser_title:Hindi nagawang idagdag ang tagagamit
 buddy_list_err_ignore:Hindi maaaring idagdag sa talaan mo ng katoto ang mga tagagamit na hindi pumapansin sa iyo.
 buddy_list_update:Tinitingnan-tingnan ang sariling talaan ng katoto
 core_err_invinp_title:Hindi Katanggap-tanggap na Pagpapasok
-core_err_invinp_err:Sinundan mo ang isang hindi katanggap-tanggap na kawing. Mangyaring ipagbigay-alam sa <a href="mailto:{GVAR: ADMIN_EMAIL}">panginoon ng sapot</a> kung paano ka napunta rito.
+core_err_invinp_err:Sinundan mo ang isang hindi katanggap-tanggap na link. Mangyaring ipagbigay-alam sa <a href="mailto:{GVAR: ADMIN_EMAIL}">panginoon ng sapot</a> kung paano ka napunta rito.
 # Fuzzy
 core_adm_login_msg:Maaaring lumagda ang mga tagapangasiwa <a href="{GVAR: WWW_ROOT}adm/admloginuser.php">rito</a>.
 email_err_unabletoemail_title:KAMALIAN: Hindi nagawang padalhan ng e-liham
@@ -602,7 +602,7 @@ email_error_subject:Kailangan ang Paksa
 email_error_namerequired:Kailangan ang isang Pangalan
 email_error_invaliduser:Hindi katanggap-tanggap na tagagamit
 emailconf_err_invkey_title:Kamalian
-emailconf_err_invkey_msg:Hindi katanggap-tanggap na susi ng pagtitiyak. Mangyaring suriin ang iyong e-liham upang matiyak kung naipasok mo ang tamang URL. Kung pinindot mo ng dalawang ulit ang kawing, maaaring natiyak na ang akawnt mo. Lumagda sa poro umang humiling  ng ibang susi.
+emailconf_err_invkey_msg:Hindi katanggap-tanggap na susi ng pagtitiyak. Mangyaring suriin ang iyong e-liham upang matiyak kung naipasok mo ang tamang URL. Kung pinindot mo ng dalawang ulit ang link, maaaring natiyak na ang akawnt mo. Lumagda sa poro umang humiling  ng ibang susi.
 err_inc_criticaltitle:Malubhang kamalian
 err_inc_criticalmsg:Naganap ang isang kamalian. Sa kasamaang palad, mayroon ding isang suliranin sa sistema ng pag-uulat ng kamalian.
 finduser_update:Naghahanap ng mga tagagamit
@@ -646,7 +646,7 @@ post_reply_update:Tumutugon sa <a href="{TEMPLATE: msg_post_lnk}">{VAR: thr->sub
 post_topic_update:Nagsusulat ng bagong paksa sa loob ng <a href="{TEMPLATE: post_topic_update_lnk}">{VAR: frm->name}</a>
 post_error_generic:Nagkaroon ng isang kamalian
 postcheck_max_images_err:Hindi hihigit kaysa sa {GVAR: MAX_IMAGE_COUNT} mga larawan ang pinapayagan sa bawat mensahe. Mangyaring bawasan ang bilang ng mga larawan.
-postcheck_no_links_allowed:Hindi ka maaaring gumamit ng mga kawing hangga't hindi ka nakapagpapaskil ng {PLURAL: posts_before_links|$1 mga mensahe|$1 mga mensahe}.
+postcheck_no_links_allowed:Hindi ka maaaring gumamit ng mga link hangga't hindi ka nakapagpapaskil ng {PLURAL: posts_before_links|$1 mga mensahe|$1 mga mensahe}.
 postcheck_subj_needed:Kailangan ang paksa
 postcheck_no_such_user:Walang tagagamit na may pangalang {FUNC: char_fix(htmlspecialchars($v))}" sa loob ng porong ito.
 postcheck_ignored:Hindi ka maaaring magpadala ng isang pribadong mensahe sa "{FUNC: char_fix(htmlspecialchars($v))}", dahil hindi ka pinapansin ng tagagamit na ito.
@@ -1104,8 +1104,8 @@ post_common_underline:Salungguhitan
 post_common_align_left:Ipantay sa Kaliwa
 post_common_align_center:Ipantay sa Gitna
 post_common_align_right:Ipantay sa Kanan
-post_common_link:Magsingit ng isang Kawing
-post_common_link_popup:Kinalalagyan ng kawing:
+post_common_link:Magsingit ng isang Link
+post_common_link_popup:Kinalalagyan ng link:
 post_common_email:Magsingit ng isang tirahan ng E-liham
 post_common_email_popup:Tirahan ng e-liham:
 post_common_image:Magsingit ng isang larawan

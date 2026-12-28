@@ -688,7 +688,7 @@ register_err_notyouremail:درحال‌حاضر شخصی دیگر با این آ
 register_err_avatartobig:فایلی که قصد آپلود کردنش را دارید خیلی بزرگ است، بیشتر از {GVAR: CUSTOM_AVATAR_MAX_SIZE} بایت.
 register_err_avatarnotallowed:آواتاری که قصد آپلود کردنش را دارید مجاز نمی‌باشد. نوع فایل‌های مجاز را بررسی کنید.
 register_conf_subject:تأیید ثبت‌نام
-register_conf_msg:باسپاس از شما برای ثبت‌نام،\n\nبرای فعال کردن حساب‌کاربری خود، لطفاً به آدرس ذیل بروید:\n\n{FULL_ROOT}?t=emailconf&conf_key={VAR: uent->conf_key}\n\nبعد از اینکه حساب شما فعال شود، شما وارد انجمن و به صفحهٔ اصلی هدایت خواهید شد.
+register_conf_msg:با سپاس از شما برای ثبت‌نام،\n\nبرای فعال کردن حساب‌کاربری خود، لطفاً به نشانی زیر بروید:\n\n{FULL_ROOT}?t=emailconf&conf_key={VAR: uent->conf_key}\n\nپس از اینکه حساب شما فعال شود، شما وارد انجمن و به صفحهٔ اصلی هدایت خواهید شد.
 register_welcome_subject:تایید ثبت‌نام در انجمن
 register_welcome_msg:باسپاس از شما برای ثبت‌نام،\n\nجزئیات کاربری شما جهت ورود به انجمن، به شرح ذیل می‌باشد:\n\nآدرس انجمن: {TEMPLATE: index_update_lnk}\nنام کاربری: {VAR: uent->login}\nرمز عبور: {VAR: _POST['reg_plaintext_passwd']}\n\nلطفا توجه داشته باشید که رمز عبور به حروف کوچک و بزرگ حساس است!\n\nبرای تغییر در تنظیمات یا پروفایلتان، به صفحهٔ زیر بروید:\n{FULL_ROOT}?t=register
 register_err_cantreg_title:خطا: عدم امکان ثبت‌نام

@@ -8,6 +8,7 @@
 # Author: Minisarm
 # Author: Naudefj
 # Author: SZ475
+# Author: Trotinel Iftode
 # Author: Wintereu
 
 action:Acțiune
@@ -79,6 +80,7 @@ cal_day_heading:Evenimente pentru ziua respectivă
 cal_no_events:Niciun eveniment pentru ziua respectivă.
 cal_update:Răsfoind calendarul forumului
 cal_birthday:Ziua de naștere: {VAR: user}
+cal_birthdays:{PLURAL: birthdays| ziua de naștere $1 | zile de naștere $1 }
 cal_birthday_age:({PLURAL: age|$1 an|$1 ani}).
 message:Mesaj
 message_counter:Utilizatorii noștri au trimis un număr de <b>{PLURAL: post_count|$1 mesaj|$1 mesaje}</b> pe marginea <b>{PLURAL: thread_count|a $1 temă|a $1 teme}</b>.
