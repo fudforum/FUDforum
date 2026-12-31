@@ -311,7 +311,7 @@ finduser_action:Akcja
 yes:Tak
 no:Nie
 register_email:E‐mail
-edit_time_limit:<b>Ograniczenie czasu edycji</b>: {GVAR: EDIT_TIME_LIMIT} minut
+edit_time_limit:<b>Ograniczenie czasu edycji</b>: {GVAR: EDIT_TIME_LIMIT} min
 no_edit_time_limit:<b>Ograniczenie czasu edycji</b>: Nieograniczony
 pmuserloc_login:Nazwa użytkownika:
 pmuserloc_submit:Wyślij
@@ -593,7 +593,7 @@ tabs_ignore_list:Lista ignorowanych
 tabs_private_messaging:Prywatne wiadomości
 single_msg_delete:Zamierzasz <span class="ErrorText">usunąć</font> wiadomość zatytułowaną: <b>{VAR: data[3]}</b>
 thread_delete:Zamierzasz <span class="ErrorText">usunąć cały wątek</span> zatytułowany: <b>{VAR: data[3]}</b>
-delete_proceed:<font size="3"><b>Czy napewno chcesz to zrobić?</b></font>
+delete_proceed:<font size="3"><b>Czy na pewno chcesz to zrobić?</b></font>
 delete_yes:Tak
 delete_no:Nie
 error_invalidurl:Nieprawidłowy adres
@@ -739,9 +739,9 @@ remail_emailsent:List został wysłany
 remail_email:Cześć,\n\nZnalazłem interesującą dyskusję na temat „{VAR: data->subject}” na forum {GVAR: FORUM_TITLE}. Jeśli masz ochotę zapoznać się z tą dyskusją wejdź na stronę\n  {FULL_ROOT}{ROOT}?t=rview&amp;th={VAR: data->id}&amp;rid={DEF: _uid}\n\nPozdrawiam,\n\n{VAR: usr->alias}
 poll_add_option:Dodaj Opcję:
 post_opt_html_on:<b>HTML</b> jest <b>Włączony</b>
-post_opt_fud_on:<b><a href="{TEMPLATE: post_opt_fud_on_lnk}" target="_blank"><b>FUD Code</b> jest <b>Włączony</b></a>
+post_opt_fud_on:<b><a href="{TEMPLATE: post_opt_fud_on_lnk}" target="_blank"><b>FUD Code</b> jest <b>włączony</b></a>
 post_opt_images_on:<b>Obrazki</b> są <b>Włączone</b>
-post_opt_smilies_on:<a href="{TEMPLATE: post_opt_smilies_on_lnk}" target="_blank"><b>Uśmieszki</b> są <b>Włączone</b></a></a>
+post_opt_smilies_on:<a href="{TEMPLATE: post_opt_smilies_on_lnk}" target="_blank"><b>Uśmieszki</b> są <b>włączone</b></a></a>
 post_opt_html_off:<b>HTML</b> jest <b>Wyłączony</b>
 post_opt_fud_off:<b>FUD Code</b> jest <b>Wyłączony</b>
 post_opt_images_off:<b>Obrazki</b> są <b>Wyłączone</b>
